@@ -1,0 +1,308 @@
+{
+ "dias": [
+  {
+   "fecha": "2026-12-11",
+   "titular_dia": "Cae Netanyahu, Putin enseña los dientes y Wall Street se pega un batacazo",
+   "mercados": [
+    {
+     "n": "S&P 500",
+     "v": "7.046,57",
+     "c": -2.91,
+     "hist": [
+      null,
+      7222.54,
+      7257.08,
+      7258.07,
+      7046.57
+     ]
+    },
+    {
+     "n": "MSCI World",
+     "v": "4.579,47",
+     "c": -2.19,
+     "hist": [
+      4704.09,
+      4663.87,
+      4680.4,
+      4681.8,
+      4579.47
+     ]
+    },
+    {
+     "n": "Oro",
+     "v": "3.769 $/oz",
+     "c": -1.64,
+     "hist": [
+      null,
+      null,
+      null,
+      3824.94,
+      3769.42
+     ]
+    },
+    {
+     "n": "Bitcoin",
+     "v": "47.300 $",
+     "c": -5.61,
+     "hist": [
+      null,
+      null,
+      null,
+      50112.6,
+      47299.5
+     ]
+    },
+    {
+     "n": "Nvidia",
+     "v": "125,57 $",
+     "c": -5.46,
+     "hist": [
+      138.81,
+      130.87,
+      129.86,
+      132.82,
+      125.57
+     ]
+    },
+    {
+     "n": "Anthropic",
+     "v": "116,20 $",
+     "c": -1.92,
+     "hist": [
+      126.0,
+      null,
+      null,
+      118.47,
+      116.2
+     ]
+    }
+   ],
+   "noticias": [
+    {
+     "cat": "geo",
+     "titular": "Adiós a Netanyahu: Eisenkot toma el mando en Israel",
+     "lugar": "Jerusalén, Israel",
+     "lat": 31.78,
+     "lon": 35.22,
+     "zoom": 5,
+     "paises": [
+      "376"
+     ],
+     "texto": "La Knéset aprobó el gobierno de Gadi Eisenkot, exjefe del Ejército, y Netanyahu, el primer ministro que más tiempo ha gobernado Israel, sale del poder. Es un gobierno frágil: a última hora Eisenkot tuvo que ofrecer ministerios a dos diputados ultraortodoxos para asegurarse los votos. Promete romper con la línea de Netanyahu en Cisjordania, aunque de momento mantiene los asentamientos y la ocupación.",
+     "clave": "Para el MUN: un cambio de gobierno no cambia de golpe la política exterior. Fíjate en lo que se mantiene (Cisjordania) y en lo que cambia.",
+     "fuentes": [
+      {
+       "n": "SBS News",
+       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008887955"
+      }
+     ],
+     "ambito": "int",
+     "tema": "Geopolítica"
+    },
+    {
+     "cat": "eco",
+     "titular": "La Fed aprieta: sube los tipos y avisa de que habrá más",
+     "lugar": "Washington, EE. UU.",
+     "lat": 38.9,
+     "lon": -77.04,
+     "zoom": 5,
+     "paises": [
+      "840"
+     ],
+     "texto": "La Reserva Federal, con Kevin Warsh al frente, subió los tipos 0,25 puntos, hasta el 4–4,25 %. Es su segunda subida de 2026, y prevé dos o tres más el año que viene. Un día después, el IPC de noviembre confirmó que la inflación sigue en el 3,7 % (2,9 % la subyacente), lejos del objetivo del 2 %. Con el dinero más caro, los préstamos cuestan más y la economía se enfría.",
+     "clave": "Truco para recordarlo: si suben los tipos, el dólar suele subir y la bolsa suele bajar. Ayer pasó justo eso.",
+     "fuentes": [
+      {
+       "n": "CBS News",
+       "url": "https://cbsnews.com/news/cpi-report-inflation-november-2026"
+      }
+     ],
+     "ambito": "int",
+     "tema": "Economía"
+    },
+    {
+     "cat": "bolsa",
+     "titular": "Jueves negro en Wall Street: el S&P 500 se deja casi un 3 %",
+     "lugar": "Nueva York, EE. UU.",
+     "lat": 40.71,
+     "lon": -74.0,
+     "zoom": 5,
+     "paises": [
+      "840"
+     ],
+     "texto": "El S&P 500 cayó un 2,91 % (7.046,57 puntos), el Nasdaq un 3,03 % y el Dow Jones un 3,13 %, más de 1.500 puntos. Se juntaron la subida de tipos, la inflación y nuevas dudas sobre cómo se financia la IA. El IBEX 35 cayó un 1,15 %, hasta los 19.242,70 puntos, su nivel más bajo de diciembre. El VIX, el «índice del miedo», saltó por encima de 25.",
+     "clave": "El S&P 500 ya está casi un 10 % por debajo de su récord de octubre (7.818,93). A partir de un 10 % de caída, a eso se le llama «corrección».",
+     "fuentes": [
+      {
+       "n": "Portfolio Terminal",
+       "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
+      },
+      {
+       "n": "El Folio",
+       "url": "https://elfolio.es/la-bolsa-hoy-10-de-diciembre-2026/"
+      }
+     ],
+     "ambito": "int",
+     "tema": "Bolsa"
+    },
+    {
+     "cat": "geo",
+     "titular": "Putin blinda Kaliningrado y pone precio a la paz: todo Donetsk",
+     "lugar": "Kaliningrado, Rusia",
+     "lat": 54.71,
+     "lon": 20.51,
+     "zoom": 5,
+     "paises": [
+      "643"
+     ],
+     "texto": "En su rueda de prensa anual, Putin anunció más defensas en Kaliningrado, el trozo de Rusia encajado entre Polonia y Lituania, dos países de la OTAN, para frenar lo que llama una posible agresión europea. También dejó claro que la guerra en Ucrania acabará cuando Rusia controle toda la región de Donetsk. Mientras tanto, dos países de la UE bloquean el nuevo paquete de sanciones contra Moscú.",
+     "clave": "Para Organización de la UE: las sanciones se aprueban por unanimidad en el Consejo, así que basta con que dos países se planten para frenarlas.",
+     "fuentes": [
+      {
+       "n": "El País",
+       "url": "https://elpais.com/internacional/2026-12-10/putin-ordena-el-refuerzo-militar-de-kaliningrado-para-que-nadie-se-plantee-su-anexion.html"
+      },
+      {
+       "n": "Euronews",
+       "url": "https://es.euronews.com/2026/12/10/euronews-hoy-las-noticias-del-jueves-10-de-diciembre-de-2026-europa-acuerda-el-marco-del-e"
+      }
+     ],
+     "ambito": "int",
+     "tema": "Geopolítica"
+    },
+    {
+     "cat": "geo",
+     "titular": "Trump and Xi extend their trade truce ahead of the G20",
+     "lugar": "Pekín ↔ Washington",
+     "lat": 39.9,
+     "lon": 116.4,
+     "zoom": 1.6,
+     "hacia": {
+      "lat": 38.9,
+      "lon": -77.04
+     },
+     "paises": [
+      "156",
+      "840"
+     ],
+     "texto": "The US-China tariff truce was due to expire on 10 January, but Trump says it will be extended: \"We'll extend it, and we'll do better.\" In return, China has promised to buy more soybeans and other American goods. The two leaders will meet next week at the G20 summit in Doral, Florida, their fourth face-to-face meeting this year.",
+     "clave": "Para Economía Internacional: es una guerra comercial congelada, en la que los aranceles se usan como arma para negociar.",
+     "fuentes": [
+      {
+       "n": "AP (Local10)",
+       "url": "https://www.local10.com/business/2026/12/10/trump-says-us-and-china-will-extend-a-trade-truce-set-to-expire-jan-10-as-he-prepares-to-meet-xi/"
+      }
+     ],
+     "ambito": "int",
+     "tema": "Geopolítica",
+     "lang": "en",
+     "vocab": [
+      {
+       "en": "truce",
+       "es": "tregua"
+      },
+      {
+       "en": "tariff",
+       "es": "arancel"
+      },
+      {
+       "en": "to expire",
+       "es": "caducar, vencer"
+      },
+      {
+       "en": "soybeans",
+       "es": "soja"
+      },
+      {
+       "en": "summit",
+       "es": "cumbre"
+      }
+     ]
+    },
+    {
+     "ambito": "esp",
+     "cat": "esp",
+     "tema": "Política",
+     "titular": "Cuenta atrás para el Gobierno de Feijóo: el lunes, a la Moncloa con 93 peticiones",
+     "lugar": "Madrid, España",
+     "lat": 40.44,
+     "lon": -3.74,
+     "zoom": 6,
+     "paises": [
+      "724"
+     ],
+     "texto": "Quince días después de las elecciones del 29-N, Feijóo se reunirá el lunes 14 a las 10:00 con Pedro Sánchez, presidente en funciones, para preparar el traspaso de poderes. Llevará un documento con 93 peticiones del PP. Mientras tanto, PP y Vox negocian en secreto el futuro Gobierno de coalición: dicen tener un «ánimo de entendimiento total», pero siguen chocando en la «prioridad nacional» y en el reparto de ministerios.",
+     "clave": "Para Sistemas Políticos Comparados: es un traspaso de poder con Gobierno en funciones y una coalición que todavía se está negociando. Un caso de manual.",
+     "fuentes": [
+      {
+       "n": "Moncloa.com",
+       "url": "https://www.moncloa.com/2026/12/11/feijoo-moncloa-93-peticiones-pp-3484821"
+      },
+      {
+       "n": "EFE (Infobae)",
+       "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026/"
+      }
+     ]
+    },
+    {
+     "ambito": "esp",
+     "cat": "esp",
+     "tema": "España en la UE",
+     "titular": "Sánchez pide aplazar la cumbre europea para que vaya Feijóo, y Bruselas acepta",
+     "lugar": "Madrid ↔ Bruselas",
+     "lat": 40.42,
+     "lon": -3.7,
+     "zoom": 4,
+     "hacia": {
+      "lat": 50.85,
+      "lon": 4.35
+     },
+     "paises": [
+      "724",
+      "56"
+     ],
+     "texto": "Sánchez envió una carta a António Costa, presidente del Consejo Europeo, para pedir que la cumbre de diciembre pase a enero y así pueda ir el nuevo presidente. Costa la ha aplazado, y con ella se retrasa la negociación del presupuesto de la UE para 2028-2034. Alemania, Países Bajos e Irlanda se han quejado, y el PP europeo acusa a Sánchez de perjudicar a España y a la UE.",
+     "clave": "Para Organización de la UE: el Consejo Europeo fija las grandes prioridades y el marco financiero plurianual se decide por unanimidad, así que el retraso de un solo país frena a todos.",
+     "fuentes": [
+      {
+       "n": "EFE (Infobae)",
+       "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/"
+      },
+      {
+       "n": "Euronews",
+       "url": "https://es.euronews.com/2026/12/10/euronews-hoy-las-noticias-del-jueves-10-de-diciembre-de-2026-europa-acuerda-el-marco-del-e"
+      }
+     ]
+    },
+    {
+     "ambito": "esp",
+     "cat": "esp",
+     "tema": "Cultura",
+     "titular": "La RAE tendrá por primera vez una directora: Inés Fernández-Ordóñez",
+     "lugar": "Madrid, España",
+     "lat": 40.415,
+     "lon": -3.689,
+     "zoom": 6,
+     "paises": [
+      "724"
+     ],
+     "texto": "La filóloga Inés Fernández-Ordóñez ha sido elegida directora de la Real Academia Española. Es la primera mujer al frente de la institución en más de tres siglos de historia. La RAE es la que fija las normas del español que comparten más de 20 países.",
+     "clave": "Dato para lucirte: la RAE coordina las normas con las academias de la lengua de toda Hispanoamérica. Es «diplomacia del idioma».",
+     "fuentes": [
+      {
+       "n": "COPE",
+       "url": "https://www.cope.es/programas/la-linterna/horas-completas/22-00h-10-dic-2026-linterna-20261210_3491872.html"
+      }
+     ]
+    }
+   ],
+   "hist_fechas": [
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+   ]
+  }
+ ]
+}
