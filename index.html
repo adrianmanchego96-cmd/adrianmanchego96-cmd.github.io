@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#0b1a5c">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -81,15 +82,24 @@ h1,h2,h3{font-family:Unbounded,Inter,sans-serif;letter-spacing:-.02em;line-heigh
 .card.esp .go{background:var(--esp);color:#2a1600}
 .go:hover{filter:brightness(.94)}
 .mapbtn{min-height:40px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:none;cursor:pointer;font-weight:600;font-size:14px}
-.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px}
-.tk{background:var(--glass);border:1px solid #ffffff14;border-radius:18px;padding:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center}
-.tk b{font-size:14px;color:var(--soft);font-weight:600}
-.tk .v{font:800 20px Inter,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
-.tk i{font-style:normal;font-weight:800;font-size:14px;padding:2px 8px;border-radius:7px;white-space:nowrap;justify-self:end}
+.mkwrap{padding-top:18px}
+.mkh{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.mkh b{font:800 15px Unbounded,sans-serif}
+.mkh span{color:var(--soft);font-size:13px;font-weight:600}
+.mk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+@media (max-width:1000px){.mk{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-left:calc(-1*max(4vw,16px));margin-right:calc(-1*max(4vw,16px));padding:0 max(4vw,16px) 4px}.mk::-webkit-scrollbar{display:none}.tk{flex:0 0 172px;scroll-snap-align:start}}
+.tk{background:var(--glass);border:1px solid #ffffff14;border-radius:14px;padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;align-items:center}
+.tk b{font-size:13px;color:var(--soft);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tk .v{font:800 17px Inter,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;grid-column:1/-1}
+.tk i{font-style:normal;font-weight:800;font-size:12px;padding:1px 6px;border-radius:6px;white-space:nowrap;justify-self:end}
 .dn{background:#ff3b5c;color:#fff}.upc{background:#00d39a;color:#062a20}
-.spark{grid-column:1/-1;height:46px;margin-top:8px}
+.spark{grid-column:1/-1;height:28px;margin-top:4px}
 .spark svg{width:100%;height:100%;display:block;overflow:visible}
-.wk{grid-column:1/-1;font-size:13px;color:var(--soft)}
+.wk{grid-column:1/-1;font-size:11.5px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cn{font:700 11px Inter,sans-serif;fill:#3a2a00;text-anchor:middle;dominant-baseline:central;paint-order:stroke;stroke:#f4e3b5;stroke-width:3px;stroke-linejoin:round;pointer-events:none;opacity:0;transition:opacity .2s}
+.cn.on{opacity:.85}
+.inst{display:none;margin:8px 0 0;font-size:14px;color:var(--soft)}
+.inst.on{display:block}
 .fig{position:relative;min-height:min(60vh,560px);border-radius:24px;overflow:hidden;background:radial-gradient(circle at 30% 30%,var(--sea2),#16318f);box-shadow:0 0 0 1px #ffffff1a inset}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
 .land{fill:var(--land);stroke:var(--edge);stroke-width:.5}
@@ -166,6 +176,18 @@ h1,h2,h3{font-family:Unbounded,Inter,sans-serif;letter-spacing:-.02em;line-heigh
     <small id="greet">Buenos días</small>
     <h1 id="lede">Cargando las noticias del día…</h1>
   </section>
+  <section class="wrap mkwrap" id="mercados" aria-label="Mercados, cierre anterior">
+    <div class="mkh"><b>Mercados</b><span id="cMk"></span></div>
+    <div class="mk" id="mk"></div>
+  </section>
+  <section class="wrap sec" id="mapa">
+    <div class="fig" id="fig">
+      <svg id="map" role="img" aria-label="Mapa del mundo con las noticias del día"></svg>
+      <div class="legend" id="legend"></div>
+      <div class="pop" id="pop" role="dialog" aria-live="polite"></div>
+      <div class="zoom"><button class="btn" id="zin" aria-label="Acercar">+</button><button class="btn" id="zout" aria-label="Alejar">−</button><button class="btn w" id="zall">Ver todo</button></div>
+    </div>
+  </section>
   <section class="wrap sec" id="internacional">
     <div class="sh"><div class="badge b-int"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div><h2>Internacional</h2><span id="cInt"></span></div>
     <div class="list" id="lInt"></div>
@@ -174,26 +196,13 @@ h1,h2,h3{font-family:Unbounded,Inter,sans-serif;letter-spacing:-.02em;line-heigh
     <div class="sh"><div class="badge b-esp" aria-hidden="true"></div><h2>España</h2><span id="cEsp"></span></div>
     <div class="list" id="lEsp"></div>
   </section>
-  <section class="wrap sec" id="mercados">
-    <div class="sh"><div class="badge" style="background:var(--bolsa)"><svg viewBox="0 0 24 24" fill="none" stroke="#062a20" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><h2>Mercados</h2><span id="cMk"></span></div>
-    <div class="mk" id="mk"></div>
-  </section>
-  <section class="wrap sec" id="mapa">
-    <div class="sh"><div class="badge" style="background:var(--geo)"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div><h2>Mapa</h2></div>
-    <div class="fig" id="fig">
-      <svg id="map" role="img" aria-label="Mapa del mundo con las noticias del día"></svg>
-      <div class="legend" id="legend"></div>
-      <div class="pop" id="pop" role="dialog" aria-live="polite"></div>
-      <div class="zoom"><button class="btn" id="zin" aria-label="Acercar">+</button><button class="btn" id="zout" aria-label="Alejar">−</button><button class="btn w" id="zall">Ver todo</button></div>
-    </div>
-  </section>
   <p class="wrap note">Información, no consejos de inversión. Tu nombre y tu racha se guardan solo en este dispositivo.</p>
 </main>
 <nav class="tabs" id="tabs" aria-label="Secciones">
-  <a class="tab on" href="#internacional" data-s="internacional"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Mundo</a>
+  <a class="tab on" href="#mapa" data-s="mapa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Mapa</a>
+  <a class="tab" href="#internacional" data-s="internacional"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Mundo</a>
   <a class="tab" href="#espana" data-s="espana"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M3 14h18"/></svg>España</a>
   <a class="tab" href="#mercados" data-s="mercados"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/></svg>Mercados</a>
-  <a class="tab" href="#mapa" data-s="mapa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Mapa</a>
 </nav>
 <div class="sheet" id="sheet">
   <div class="shade" id="shade"></div>
@@ -202,6 +211,7 @@ h1,h2,h3{font-family:Unbounded,Inter,sans-serif;letter-spacing:-.02em;line-heigh
     <div><h3>Tu racha</h3><div class="big"><span id="sN2">1</span> <span style="font-size:18px">días seguidos</span></div><p style="margin:4px 0 0;color:var(--soft);font-size:14px" id="best"></p></div>
     <div><h3>Tu nombre</h3><form class="field" id="nameF"><input id="nameI" maxlength="24" autocomplete="given-name" placeholder="Escribe tu nombre"><button>Guardar</button></form></div>
     <div><h3>Días anteriores</h3><div class="row" id="days"></div></div>
+    <div><h3>Pantalla de inicio</h3><div class="row"><button class="chip" id="inst">Añadir a la pantalla de inicio</button></div><p class="inst" id="instT"></p></div>
     <div><h3>Voz</h3><div class="row"><button class="chip" id="play2">Escuchar los titulares</button></div></div>
   </aside>
 </div>
@@ -218,6 +228,7 @@ h1,h2,h3{font-family:Unbounded,Inter,sans-serif;letter-spacing:-.02em;line-heigh
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script>
 {
+const NOMBRES={"242":"Fiji","834":"Tanzania","732":"Sahara Occidental","124":"Canadá","840":"EE. UU.","398":"Kazajistán","860":"Uzbekistán","598":"Papua Nueva Guinea","360":"Indonesia","32":"Argentina","152":"Chile","180":"R. D. del Congo","706":"Somalia","404":"Kenia","729":"Sudán","148":"Chad","332":"Haití","214":"República Dominicana","643":"Rusia","44":"Bahamas","238":"Malvinas","578":"Noruega","304":"Groenlandia","260":"Tierras Australes Francesas","626":"Timor-Leste","710":"Sudáfrica","426":"Lesoto","484":"México","858":"Uruguay","76":"Brasil","68":"Bolivia","604":"Perú","170":"Colombia","591":"Panamá","188":"Costa Rica","558":"Nicaragua","340":"Honduras","222":"El Salvador","320":"Guatemala","84":"Belice","862":"Venezuela","328":"Guyana","740":"Suriname","250":"Francia","218":"Ecuador","630":"Puerto Rico","388":"Jamaica","192":"Cuba","716":"Zimbabue","72":"Botswana","516":"Namibia","686":"Senegal","466":"Malí","478":"Mauritania","204":"Benin","562":"Níger","566":"Nigeria","120":"Camerún","768":"Togo","288":"Ghana","384":"Costa de Marfil","324":"Guinea","624":"Guinea Bissau","430":"Liberia","694":"Sierra Leona","854":"Burkina Faso","140":"República Centroafricana","178":"Congo","266":"Gabón","226":"Guinea Ecuatorial","894":"Zambia","454":"Malaui","508":"Mozambique","748":"Esuatini","24":"Angola","108":"Burundi","376":"Israel","422":"Líbano","450":"Madagascar","275":"Palestina","270":"Gambia","788":"Túnez","12":"Argelia","400":"Jordania","784":"Emiratos Árabes Unidos","634":"Catar","414":"Kuwait","368":"Iraq","512":"Omán","548":"Vanuatu","116":"Camboya","764":"Tailandia","418":"Laos","104":"Myanmar","704":"Vietnam","408":"Corea del Norte","410":"Corea del Sur","496":"Mongolia","356":"India","50":"Bangladesh","64":"Bután","524":"Nepal","586":"Pakistán","4":"Afganistán","762":"Tayikistán","417":"Kirguistán","795":"Turkmenistán","364":"Irán","760":"Siria","51":"Armenia","752":"Suecia","112":"Bielorrusia","804":"Ucrania","616":"Polonia","40":"Austria","348":"Hungría","498":"Moldavia","642":"Rumanía","440":"Lituania","428":"Letonia","233":"Estonia","276":"Alemania","100":"Bulgaria","300":"Grecia","792":"Turquía","8":"Albania","191":"Croacia","756":"Suiza","442":"Luxemburgo","56":"Bélgica","528":"Países Bajos","620":"Portugal","724":"España","372":"Irlanda","540":"Nueva Caledonia","90":"Islas Salomón","554":"Nueva Zelanda","36":"Australia","144":"Sri Lanka","156":"China","158":"Taiwán","380":"Italia","208":"Dinamarca","826":"Reino Unido","352":"Islandia","31":"Azerbaiyán","268":"Georgia","608":"Filipinas","458":"Malasia","96":"Brunei Darussalam","705":"Eslovenia","246":"Finlandia","703":"Eslovaquia","203":"República Checa","232":"Eritrea","392":"Japón","600":"Paraguay","887":"Yemen","682":"Arabia Saudita","10":"Antártida","196":"Chipre","504":"Marruecos","818":"Egipto","434":"Libia","231":"Etiopía","262":"Yibuti","800":"Uganda","646":"Ruanda","70":"Bosnia y Herzegovina","807":"Macedonia del Norte","688":"Serbia","499":"Montenegro","780":"Trinidad y Tobago","728":"Sudán del Sur"};
 const CAT={geo:{n:'Geopolítica',c:'var(--geo)'},eco:{n:'Economía',c:'var(--eco)'},bolsa:{n:'Bolsa',c:'var(--bolsa)'},esp:{n:'España',c:'var(--esp)'}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//i.test(u||'')?u:'#';
@@ -300,9 +311,9 @@ function renderMk(){
   const F=day.hist_fechas||[];
   $('mk').innerHTML=(day.mercados||[]).map(m=>{
     const h=Array.isArray(m.hist)?m.hist:[];const idx=h.map((v,i)=>v==null?-1:i).filter(i=>i>=0);
-    let wk='';if(idx.length>=2){const a=h[idx[0]],b=h[idx[idx.length-1]],ch=(b-a)/a*100;wk=`Desde el ${F[idx[0]]?esc(fmtDay(F[idx[0]])):'inicio'}: ${esc(pct(Math.round(ch*100)/100))}`}
+    let wk='';if(idx.length>=2){const a=h[idx[0]],b=h[idx[idx.length-1]],ch=(b-a)/a*100;wk=`${idx.length} sesiones: ${esc(pct(Math.round(ch*100)/100))}`}
     const up=idx.length>=2?h[idx[idx.length-1]]>=h[idx[0]]:(m.c||0)>=0;
-    return `<div class="tk"><b>${esc(m.n)}</b>${typeof m.c==='number'?`<i class="${m.c<0?'dn':'upc'}">${m.c<0?'▼':'▲'} ${esc(pct(m.c))}</i>`:'<i></i>'}<span class="v">${esc(m.v||'—')}</span><span></span><div class="spark">${spark(h,up)}</div>${wk?`<span class="wk">${wk}</span>`:''}</div>`}).join('');
+    return `<div class="tk"><b>${esc(m.n)}</b>${typeof m.c==='number'?`<i class="${m.c<0?'dn':'upc'}">${m.c<0?'▼':'▲'} ${esc(pct(m.c))}</i>`:'<i></i>'}<span class="v">${esc(m.v||'—')}</span><div class="spark">${spark(h,up)}</div>${wk?`<span class="wk">${wk}</span>`:''}</div>`}).join('');
   $('cMk').textContent='Cierre anterior';
   if(day===DATA.dias[0])liveBtc();
 }
@@ -327,7 +338,9 @@ function drawMap(){
   proj=d3.geoNaturalEarth1().fitExtent([[10,50],[W-10,H-60]],{type:'Sphere'});path=d3.geoPath(proj);
   g=svg.append('g');g.append('path').attr('class','grat').attr('d',path(d3.geoGraticule10()));
   const hl=new Set(day.noticias.filter(n=>show[n.cat]).flatMap(n=>n.paises||[]));
-  if(world&&window.topojson){const fc=topojson.feature(world,world.objects.countries);g.append('g').selectAll('path').data(fc.features).join('path').attr('class',d=>'land'+(hl.has(String(Number(d.id)))?' hl':'')).attr('d',path)}
+  if(world&&window.topojson){const fc=topojson.feature(world,world.objects.countries);g.append('g').selectAll('path').data(fc.features).join('path').attr('class',d=>'land'+(hl.has(String(Number(d.id)))?' hl':'')).attr('d',path);
+    const L=fc.features.filter(f=>f.id!=null&&NOMBRES[String(Number(f.id))]).map(f=>{const big=f.geometry.type==='MultiPolygon'?{type:'Polygon',coordinates:f.geometry.coordinates.slice().sort((a,b)=>d3.geoArea({type:'Polygon',coordinates:b})-d3.geoArea({type:'Polygon',coordinates:a}))[0]}:f;const c=path.centroid(big);return{n:NOMBRES[String(Number(f.id))],x:c[0],y:c[1],a:path.area(big)}}).filter(d=>isFinite(d.x)&&isFinite(d.y));
+    g.append('g').attr('class','names').selectAll('text').data(L).join('text').attr('class','cn').attr('x',d=>d.x).attr('y',d=>d.y).text(d=>d.n)}
   day.noticias.forEach(n=>{if(!n.hacia||!show[n.cat])return;const a=proj([n.lon,n.lat]),b=proj([n.hacia.lon,n.hacia.lat]);const mx=(a[0]+b[0])/2,my=Math.min(a[1],b[1])-Math.abs(a[0]-b[0])*.28-10;g.append('path').attr('class','arc').style('stroke',CAT[n.cat].c).attr('d',`M${a[0]},${a[1]}Q${mx},${my} ${b[0]},${b[1]}`)});
   const pts=[],rank={};let ri=0,re=0;day.noticias.forEach((n,i)=>{rank[i]=n.ambito==='esp'?++re:++ri});
   const D=day.noticias.map((n,i)=>({...n,i,r:rank[i]})).filter(d=>show[d.cat]);
@@ -339,6 +352,7 @@ function drawMap(){
   pins.append('text').text(d=>(d.ambito==='esp'?'E':'')+d.r);
   zoomB=d3.zoom().scaleExtent([1,14]).on('zoom',e=>{g.attr('transform',e.transform);const k=e.transform.k;
     g.selectAll('.pin').attr('transform',d=>{const p=proj([d.lon,d.lat]),o=d._n||[0,0];return`translate(${p[0]+o[0]/k},${p[1]+o[1]/k}) scale(${1/Math.pow(k,.85)})`});
+    g.selectAll('.cn').style('font-size',(11/k)+'px').style('stroke-width',(3/k)+'px').classed('on',d=>k>=1.8&&d.a*k*k>(W<600?2500:1800));
     g.selectAll('.land').style('stroke-width',.5/k);g.selectAll('.grat').style('stroke-width',1/k);g.selectAll('.arc').style('stroke-width',2.5/k).style('stroke-dasharray',`${6/k} ${6/k}`)});
   svg.call(zoomB).on('dblclick.zoom',null);svg.call(zoomB.transform,d3.zoomIdentity);
 }
@@ -379,11 +393,24 @@ function speak(){
 }
 if(synth&&window.SpeechSynthesisUtterance){$('play').hidden=false;$('play').onclick=speak;$('play2').onclick=()=>{closeMenu();speak()}}else{$('play2').closest('div').parentElement.hidden=true}
 
+
+/* añadir a la pantalla de inicio */
+let deferred=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(standalone)$('inst').closest('div').parentElement.hidden=true;
+$('inst').onclick=async()=>{
+  const t=$('instT');
+  if(deferred){deferred.prompt();const r=await deferred.userChoice.catch(()=>null);deferred=null;if(r&&r.outcome==='accepted'){t.textContent='¡Hecho! Ya la tienes en la pantalla de inicio.';t.classList.add('on')}return}
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  t.textContent=ios?'En Safari: pulsa el botón Compartir (el cuadrado con la flecha hacia arriba) y elige «Añadir a pantalla de inicio».':'En Chrome: pulsa los tres puntos ⋮ de arriba a la derecha y elige «Añadir a pantalla de inicio» o «Instalar aplicación».';
+  t.classList.add('on');
+};
 /* pestañas en el móvil */
 const tabs=[...document.querySelectorAll('.tab')];
 tabs.forEach(t=>t.addEventListener('click',e=>{e.preventDefault();$(t.dataset.s).scrollIntoView({block:'start'})}));
 const io=new IntersectionObserver(es=>{es.forEach(x=>{if(x.isIntersecting)tabs.forEach(t=>t.classList.toggle('on',t.dataset.s===x.target.id))})},{rootMargin:'-40% 0px -55% 0px'});
-['internacional','espana','mercados','mapa'].forEach(id=>io.observe($(id)));
+['mercados','mapa','internacional','espana'].forEach(id=>io.observe($(id)));
 
 streak();greet();
 if(!get('tmh-bienvenida',0))$('welcome').classList.add('on');
