@@ -2,7 +2,7 @@
  "dias": [
   {
    "fecha": "2026-12-11",
-   "titular_dia": "Israel estrena Gobierno, el petróleo se desinfla y Wall Street se lame las heridas",
+   "titular_dia": "Bin Salmán planta a Trump, Europa sangra en bolsa y el ébola no da tregua",
    "hist_fechas": [
     "2026-12-04",
     "2026-12-07",
@@ -89,24 +89,26 @@
      "ambito": "int",
      "cat": "geo",
      "tema": "Geopolítica",
-     "titular": "Adiós a Netanyahu: Eisenkot estrena Gobierno en Israel",
-     "lugar": "Jerusalén, Israel",
-     "lat": 31.78,
-     "lon": 35.22,
-     "zoom": 5,
+     "titular": "Los hutíes le arruinan el viaje a Bin Salmán: no irá al G20 de Miami",
+     "lugar": "Riad, Arabia Saudí",
+     "lat": 24.71,
+     "lon": 46.68,
+     "zoom": 3,
      "paises": [
-      "376"
+      "682",
+      "887",
+      "840"
      ],
-     "texto": "La Knéset ha dado luz verde al Gobierno de Gadi Eisenkot, exjefe del Ejército, y se acaban casi dos décadas de gobiernos de Benjamín Netanyahu. Es una coalición frágil: Eisenkot tuvo que ofrecer ministerios a última hora a dos diputados ultraortodoxos para asegurarse los votos, y los partidos árabes tienen un peso nunca visto. Promete un cambio de rumbo, aunque de momento no toca los asentamientos de Cisjordania.",
-     "clave": "Para el MUN: cambiar de Gobierno no significa cambiar de golpe la política exterior. Fíjate en lo que se mantiene (Cisjordania) y en lo que cambia.",
+     "texto": "El príncipe heredero saudí, Mohamed bin Salmán, se queda en casa y no irá a la cumbre del G20 que Trump organiza en Miami los días 14 y 15. Dice que tiene que «supervisar» la seguridad del reino frente a la ola de misiles y drones de los hutíes de Yemen, que llegó a alcanzar la Kingdom Tower de Riad con 13 heridos. También cancela sus visitas a Italia y Grecia, y en su lugar irá el ministro de Exteriores, Faisal bin Farhan. Mientras, la coalición que lidera Arabia Saudí ha lanzado ataques masivos en Yemen.",
+     "clave": "Para el MUN: los hutíes son un actor no estatal capaz de cambiar la agenda de un G20. Repasa el papel de los actores no estatales en Derecho Internacional Público.",
      "fuentes": [
       {
-       "n": "SBS News",
-       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008887955"
+       "n": "EFE (Infobae)",
+       "url": "https://www.infobae.com/america/agencias/2026/12/11/bin-salman-cancela-su-viaje-al-g20-de-miami-para-supervisar-la-seguridad-de-arabia-saudi/"
       },
       {
-       "n": "EFE (Infobae)",
-       "url": "https://infobae.com/america/agencias/2026/12/11/viernes-11-de-diciembre-de-2026-0200-gmt"
+       "n": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/12/saudi-crown-prince-cancels-trip-miami-g20-along-visits-italy-greece"
       }
      ]
     },
@@ -114,24 +116,49 @@
      "ambito": "int",
      "cat": "bolsa",
      "tema": "Bolsa",
-     "titular": "Jueves negro en Wall Street: el S&P 500 se deja casi un 3 %",
-     "lugar": "Nueva York, EE. UU.",
-     "lat": 40.71,
-     "lon": -74.0,
-     "zoom": 5,
+     "titular": "La resaca de Wall Street llega a Europa: el IBEX pierde los 19.000 puntos",
+     "lugar": "Madrid, España",
+     "lat": 40.42,
+     "lon": -3.7,
+     "zoom": 3,
      "paises": [
-      "840"
+      "724",
+      "250",
+      "276",
+      "380"
      ],
-     "texto": "El S&P 500 cayó un 2,91 % (7.046,57 puntos), el Nasdaq un 3,03 % y el Dow Jones un 3,13 %, más de 1.500 puntos. Se juntaron tres cosas: la Fed de Kevin Warsh subió los tipos al 4–4,25 % y avisa de más subidas, la inflación de noviembre sigue en el 3,7 % y vuelven las dudas sobre cómo se financia la IA. Nvidia se dejó un 5,5 % y el IBEX 35 cayó un 1,15 %. Los tres grandes índices van camino de cerrar la semana en rojo.",
-     "clave": "El S&P 500 está casi un 10 % por debajo de su récord de octubre. Cuando la caída llega al 10 %, se le llama «corrección». Y truco para recordarlo: si suben los tipos, la bolsa suele bajar.",
+     "texto": "Las bolsas europeas han abierto el viernes con fuertes caídas, contagiadas por el desplome del jueves en Nueva York. El IBEX 35 llegó a perder más de un 2 % y bajó de los 19.000 puntos, con Repsol, Solaria, Indra, CaixaBank y Acciona entre los más castigados. A mediodía recortaba pérdidas y peleaba por volver a la cota de los 19.000. Pesan la subida de tipos de la Fed y las dudas sobre si las enormes inversiones en IA saldrán rentables.",
+     "clave": "Para Economía Internacional: es el contagio financiero. Los mercados están tan conectados que lo que decide la Fed en Washington mueve el IBEX en Madrid horas después.",
      "fuentes": [
       {
-       "n": "Portfolio Terminal",
-       "url": "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026"
+       "n": "Press Digital (agencias)",
+       "url": "https://www.pressdigital.es/articulo/economia/2026-12-11/6128170-ibex-35-cae-16-apertura-pierde-19000-puntos-petroleo-bajando-4"
       },
       {
-       "n": "América Económica",
-       "url": "https://americaeconomica.com/noticia/eeuu/wall-street-sufre-un-desplome-superior-al-3-en-el-dow-jones-y-el-nasdaq-con-nvidia-y-amd-en-el-epicentro-de-las-ventas.html"
+       "n": "El Español (Invertia)",
+       "url": "https://www.elespanol.com/invertia/mercados/20261211/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744490436_10.html"
+      }
+     ]
+    },
+    {
+     "ambito": "int",
+     "cat": "geo",
+     "tema": "Geopolítica",
+     "titular": "Viernes negro en Ucrania: nueve muertos entre un minibús atacado y un coche bomba en Kiev",
+     "lugar": "Kiev, Ucrania",
+     "lat": 50.45,
+     "lon": 30.52,
+     "zoom": 5,
+     "paises": [
+      "804",
+      "643"
+     ],
+     "texto": "Nueve personas han muerto este viernes en Ucrania. Una parte, en un ataque ruso contra un minibús en el sur del país; otras cuatro, al explotar un coche en una calle céntrica de Kiev, según el alcalde, Vitali Klitschko. La Fiscalía trata la explosión de la capital como un «ataque terrorista». Llega justo cuando los primeros ministros bálticos se reúnen para hablar de defensa y de apoyo a Ucrania.",
+     "clave": "Para Derecho Internacional Público: atacar un vehículo civil choca con el principio de distinción del Derecho Internacional Humanitario (civiles vs. objetivos militares).",
+     "fuentes": [
+      {
+       "n": "AFP (Unitel)",
+       "url": "https://unitel.bo/noticias/agencias/nueve-muertos-en-ucrania-en-ataque-ruso-a-un-minibus-y-en-explosion-de-un-coche-en-kiev-IG25450448"
       }
      ]
     },
@@ -139,99 +166,68 @@
      "ambito": "int",
      "cat": "eco",
      "tema": "Economía",
-     "titular": "El petróleo se desinfla: el Brent cae un 3 % y huele a fin de la guerra en Irán",
-     "lugar": "Estrecho de Ormuz, Irán",
-     "lat": 26.57,
-     "lon": 56.25,
+     "titular": "Reino Unido pone el freno de mano: su economía no creció nada en octubre",
+     "lugar": "Londres, Reino Unido",
+     "lat": 51.51,
+     "lon": -0.13,
      "zoom": 5,
      "paises": [
-      "364",
-      "840"
+      "826"
      ],
-     "texto": "El barril de Brent ha caído esta mañana más de un 3 %, hasta los 87,19 dólares, y el WTI estadounidense un 3,44 %, hasta los 79,12. La Cámara de Representantes de EE. UU. aprobó una resolución que pide a Trump retirar las tropas de Irán si el Congreso no autoriza el despliegue. Además, el mercado espera que sobre petróleo y, pese a los ataques en Ormuz, los petroleros siguen saliendo. En España, la gasolina ya está a precios de antes de la guerra.",
-     "clave": "Para Derecho Internacional Público y Sistemas Políticos Comparados: es el control del Congreso sobre el poder del presidente para hacer la guerra (la War Powers Resolution de 1973).",
+     "texto": "El PIB británico se quedó a cero en octubre respecto a septiembre, según la Oficina Nacional de Estadística (ONS). Los servicios cayeron un 0,1 % y anularon las subidas de la industria (+0,3 %) y la construcción (+0,7 %). Es la segunda vez en tres meses que la economía no crece mes a mes, aunque en los tres meses hasta octubre avanzó un 0,6 %. Energía cara, tipos altos y la espera por los presupuestos frenaron a hogares y empresas.",
+     "clave": "Para Economía Internacional: fíjate en la diferencia entre dato mensual y trimestral. Un mes plano no es una recesión; la recesión técnica son dos trimestres seguidos de caída.",
      "fuentes": [
       {
-       "n": "EFE (Infobae)",
-       "url": "https://www.infobae.com/america/agencias/2026/12/11/el-barril-de-brent-cae-el-3-hasta-los-87-dolares-ante-posible-fin-de-guerra-en-iran/"
+       "n": "Bolsamanía",
+       "url": "https://www.bolsamania.com/noticias/economia/reino-unido-estanca-pib-no-muestra-crecimiento-octubre--24445706.html"
       },
       {
-       "n": "El Economista",
-       "url": "https://www.eleconomista.es/mercados-cotizaciones/noticias/14035461/12/26/el-petroleo-brent-cae-mas-de-un-3-a-los-87-dolares-ante-posible-fin-de-guerra-en-iran.html"
+       "n": "Capital",
+       "url": "https://capital.es/economia/el-pib-de-reino-unido-se-estanca-en-octubre-pese-al-avance-del-0-6-en-tres-meses/241864/"
       }
      ]
     },
     {
      "ambito": "int",
-     "cat": "eco",
-     "tema": "Comercio",
-     "titular": "La UE e India, a un paso de casarse: luz verde al mayor acuerdo comercial de su historia",
-     "lugar": "Bruselas ↔ Nueva Delhi",
-     "lat": 50.85,
-     "lon": 4.35,
-     "zoom": 1.6,
-     "hacia": {
-      "lat": 28.61,
-      "lon": 77.21
-     },
-     "paises": [
-      "56",
-      "356"
-     ],
-     "texto": "Los Veintisiete han aprobado la firma del tratado de libre comercio con India, que crea una zona de unos 2.000 millones de personas. India quitará o rebajará aranceles al 96,6 % de lo que le vende la UE: los coches pasarán del 110 % a un mínimo del 10 % y el vino, del 150 % al 20-30 %. Además, el aceite de oliva dejará de pagar aranceles, una buena noticia para España. Ahora falta el visto bueno del Parlamento Europeo y la ratificación de India.",
-     "clave": "Para Organización de la UE: la política comercial es competencia exclusiva de la UE. Negocia la Comisión, autoriza el Consejo y da el sí final el Parlamento Europeo.",
-     "fuentes": [
-      {
-       "n": "Euronews",
-       "url": "https://es.euronews.com/2026/12/10/los-paises-de-la-ue-dan-luz-verde-a-la-firma-del-acuerdo-comercial-con-india"
-      },
-      {
-       "n": "Moncloa.com",
-       "url": "https://www.moncloa.com/2026/12/10/acuerdo-ue-india-modi-bruselas-3484622"
-      }
-     ]
-    },
-    {
-     "ambito": "int",
-     "cat": "bolsa",
-     "tema": "Tecnología",
+     "cat": "geo",
+     "tema": "Sanidad global",
      "lang": "en",
-     "titular": "Anthropic's Dario Amodei is TIME's 2026 Person of the Year",
-     "lugar": "San Francisco, EE. UU.",
-     "lat": 37.77,
-     "lon": -122.42,
+     "titular": "Ebola in Congo passes 13,000 cases as fighting slows the response",
+     "lugar": "Bunia, R. D. del Congo",
+     "lat": 1.56,
+     "lon": 30.25,
      "zoom": 5,
      "paises": [
-      "840"
+      "180"
      ],
-     "texto": "TIME magazine has named Dario Amodei, the co-founder and CEO of the AI company Anthropic, its 2026 Person of the Year. The editor called him \"the author of this dizzying moment\" in the race to build artificial intelligence. Amodei often warns about the risks of AI while also praising its huge potential benefits. Anthropic went public on the Nasdaq on 19 November at $111.50 a share.",
-     "clave": "Para Economía Internacional: la IA ya es un asunto de poder entre Estados, no solo de empresas. Y Anthropic es una de las 6 cotizaciones que sigues cada día.",
+     "texto": "The Ebola outbreak in the Democratic Republic of Congo has now passed 13,000 confirmed cases, and 6,495 people have died. It is the second-largest Ebola outbreak on record. It began in Ituri province in May and has spread to 8 of the country's 26 provinces. Attacks on health centres and ongoing fighting make it very hard for doctors to stop the virus.",
+     "clave": "Para el MUN (comités de la OMS o Consejo de Seguridad): una epidemia en zona de conflicto es a la vez crisis sanitaria y de seguridad. La Resolución 2177 (2014) ya trató el ébola como amenaza a la paz.",
      "fuentes": [
       {
-       "n": "ABC News",
-       "url": "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382"
+       "n": "Reuters (Yahoo News)",
+       "url": "https://www.yahoo.com/news/world/articles/congos-ebola-cases-exceed-13-234635521.html"
       }
      ],
      "vocab": [
       {
-       "en": "to name",
-       "es": "nombrar"
+       "en": "outbreak",
+       "es": "brote"
       },
       {
-       "en": "co-founder",
-       "es": "cofundador"
+       "en": "on record",
+       "es": "del que hay registro"
       },
       {
-       "en": "dizzying",
-       "es": "vertiginoso"
+       "en": "to spread",
+       "es": "propagarse"
       },
       {
-       "en": "to warn about",
-       "es": "advertir de"
+       "en": "ongoing",
+       "es": "en curso"
       },
       {
-       "en": "to go public",
-       "es": "salir a bolsa"
+       "en": "to hamper",
+       "es": "dificultar"
       }
      ]
     },
@@ -239,24 +235,24 @@
      "ambito": "esp",
      "cat": "esp",
      "tema": "Política",
-     "titular": "Cuenta atrás para el Gobierno de Feijóo: el lunes, a la Moncloa con 93 peticiones",
+     "titular": "El voto desde el extranjero, al ring: la Junta Electoral estudia los recursos de Vox",
      "lugar": "Madrid, España",
-     "lat": 40.44,
-     "lon": -3.74,
+     "lat": 40.42,
+     "lon": -3.69,
      "zoom": 6,
      "paises": [
       "724"
      ],
-     "texto": "Feijóo se reunirá el lunes 14 a las 10:00 con Pedro Sánchez, presidente en funciones, para preparar el traspaso de poderes tras las elecciones del 29-N. Llevará un documento con 93 peticiones del PP. Mientras tanto, PP y Vox negocian con mucho secretismo el futuro Gobierno de coalición: hablan de buen entendimiento, pero siguen chocando en la «prioridad nacional» y en el reparto de ministerios.",
-     "clave": "Para Sistemas Políticos Comparados: un traspaso de poder con Gobierno en funciones y una coalición todavía en negociación. Un caso de manual.",
+     "texto": "La Junta Electoral Central se reúne hoy para resolver los primeros recursos de Vox contra el recuento del voto CERA, el de los españoles que viven fuera, en las elecciones del 29-N. Vox ve «desproporcionado» que ese voto haya favorecido al PSOE en muchas provincias, pero las juntas provinciales ya han rechazado sus quejas, como en A Coruña por unanimidad. Mientras no se resuelvan, se retrasa la entrega de credenciales de algunos diputados. Habrá otra reunión el lunes 14 o el martes 15, el plazo máximo.",
+     "clave": "Para Sistemas Políticos Comparados: la administración electoral independiente es una pieza clave de cualquier democracia. Compara la JEC con otros órganos electorales.",
      "fuentes": [
       {
-       "n": "Moncloa.com",
-       "url": "https://www.moncloa.com/2026/12/11/feijoo-moncloa-93-peticiones-pp-3484821"
+       "n": "EFE (Infobae)",
+       "url": "https://www.infobae.com/espana/agencias/2026/12/11/la-junta-electoral-se-pronuncia-sobre-los-recursos-de-vox-por-el-voto-exterior/"
       },
       {
-       "n": "EFE (Infobae)",
-       "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-viernes-11-de-diciembre-de-2026/"
+       "n": "Andalucía Información",
+       "url": "https://www.andaluciainformacion.es/espana/jec-decide-impugnaciones-presentadas-vox-recuento-voto-cera-comicios/202612111204053562914.html"
       }
      ]
     },
@@ -264,50 +260,59 @@
      "ambito": "esp",
      "cat": "esp",
      "tema": "España en la UE",
-     "titular": "Sánchez pide aplazar la cumbre europea para que vaya Feijóo, y Bruselas acepta",
-     "lugar": "Madrid ↔ Bruselas",
-     "lat": 40.42,
-     "lon": -3.7,
+     "titular": "Fumar y vapear saldrá más caro: la UE sube los impuestos al tabaco",
+     "lugar": "Bruselas, Bélgica",
+     "lat": 50.85,
+     "lon": 4.35,
      "zoom": 4,
      "hacia": {
-      "lat": 50.85,
-      "lon": 4.35
+      "lat": 40.42,
+      "lon": -3.7
      },
      "paises": [
-      "724",
-      "56"
+      "56",
+      "724"
      ],
-     "texto": "Sánchez envió una carta a António Costa, presidente del Consejo Europeo, para pedir que la cumbre de diciembre pase a enero y así pueda ir el nuevo presidente. Costa la ha aplazado, y con ella se retrasa la negociación del presupuesto de la UE para 2028-2034. Alemania, Países Bajos e Irlanda se han quejado, y el PP europeo acusa a Sánchez de perjudicar a España y a la UE.",
-     "clave": "Para Organización de la UE: el marco financiero plurianual se aprueba por unanimidad, así que el retraso de un solo país frena a todos.",
+     "texto": "Los ministros de Economía de la UE (Ecofin) han acordado subir los impuestos mínimos al tabaco y aplicarlos también a vapeadores, tabaco calentado y bolsitas de nicotina. Es la primera gran reforma de la directiva desde 2011 y salió adelante tras levantarse el veto de Malta. España es de los países con el tabaco más barato de la UE, así que le tocará subir, aunque, según elEconomista, tendrá cuatro años más para endurecer su fiscalidad. El objetivo es una «generación sin tabaco» en 2040.",
+     "clave": "Para Organización de la UE: la fiscalidad exige unanimidad en el Consejo, por eso un solo país (Malta) pudo bloquearla durante semanas.",
      "fuentes": [
       {
-       "n": "EFE (Infobae)",
-       "url": "https://www.infobae.com/espana/agencias/2026/12/10/temas-del-dia-de-efe-espana-del-jueves-10-de-diciembre-de-2026-1330-horas/"
+       "n": "EFE (HolaNews)",
+       "url": "https://holanews.com/la-ue-subira-los-impuestos-al-tabaco-y-gravara-nuevas-formas-de-consumo-como-el-vapeo/"
       },
       {
-       "n": "Euronews",
-       "url": "https://es.euronews.com/2026/12/10/euronews-hoy-las-noticias-del-jueves-10-de-diciembre-de-2026-europa-acuerda-el-marco-del-e"
+       "n": "Deia",
+       "url": "https://www.deia.eus/actualidad/sociedad/2026/12/11/ue-acuerda-subir-impuestos-tabaco-11846226.html"
       }
      ]
     },
     {
      "ambito": "esp",
      "cat": "esp",
-     "tema": "Cultura",
-     "titular": "La RAE tendrá por primera vez una directora: Inés Fernández-Ordóñez",
-     "lugar": "Madrid, España",
-     "lat": 40.415,
-     "lon": -3.689,
-     "zoom": 6,
+     "tema": "Exterior",
+     "titular": "Milei le cierra la puerta a Enrique Santiago: deportado nada más aterrizar",
+     "lugar": "Buenos Aires ↔ Madrid",
+     "lat": -34.6,
+     "lon": -58.38,
+     "zoom": 1.6,
+     "hacia": {
+      "lat": 40.42,
+      "lon": -3.7
+     },
      "paises": [
+      "32",
       "724"
      ],
-     "texto": "La filóloga Inés Fernández-Ordóñez ha sido elegida directora de la Real Academia Española. Es la primera mujer al frente de la institución en sus más de tres siglos de historia. La RAE fija, junto a las demás academias, las normas de un español que comparten más de 20 países.",
-     "clave": "Dato para lucirte: la RAE trabaja con las academias de toda Hispanoamérica. Es «diplomacia del idioma», y también poder blando.",
+     "texto": "El diputado y secretario general del PCE, Enrique Santiago, denuncia que Argentina le negó la entrada y lo devolvió a España nada más llegar a Buenos Aires. Iba a la cumbre del Grupo de Puebla en La Rioja (Argentina) y asegura que se acreditó como diputado. Según él, en la frontera solo le dijeron que «no reúne los requisitos» para entrar, y habla del «autoritarismo» de Milei. Santiago representó en España a familiares de desaparecidos de la dictadura argentina.",
+     "clave": "Para Derecho Internacional Público: cada Estado decide soberanamente quién entra en su territorio, y la inmunidad parlamentaria de un diputado español no vale fuera de España.",
      "fuentes": [
       {
-       "n": "COPE",
-       "url": "https://www.cope.es/programas/la-linterna/horas-completas/22-00h-10-dic-2026-linterna-20261210_3491872.html"
+       "n": "elDiario.es",
+       "url": "https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html"
+      },
+      {
+       "n": "Vozpópuli",
+       "url": "https://www.vozpopuli.com/actualidad/argentina-deporta-al-diputado-de-iu-enrique-santiago-que-denuncia-el-autoritarismo-del-senor-milei.html"
       }
      ]
     }
