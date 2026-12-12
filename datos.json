@@ -1,322 +1,134 @@
+{"dias":[
 {
- "dias": [
+ "fecha": "2026-12-12",
+ "titular_dia": "Tregua navideña en Ucrania, Puigdemont vuelve a casa y el petróleo se desinfla",
+ "hist_fechas": ["2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"],
+ "mercados": [
+  {"n": "S&P 500", "v": "7.066,17", "c": 0.28, "hist": [7222.54, 7257.08, 7258.07, 7046.57, 7066.17]},
+  {"n": "MSCI World", "v": "4.554,24", "c": -0.14, "hist": [4663.87, 4680.4, 4681.8, 4560.69, 4554.24]},
+  {"n": "Oro", "v": "3.719 $/oz", "c": 0.97, "hist": [null, null, 3824.94, 3769.42, 3718.55]},
+  {"n": "Bitcoin", "v": "46.456 $", "c": -0.89, "hist": [null, null, 50112.6, 47299.5, 46456.0]},
+  {"n": "Nvidia", "v": "127,53 $", "c": 1.56, "hist": [130.87, 129.86, 132.82, 125.57, 127.53]},
+  {"n": "Anthropic", "v": "121,64 $", "c": 4.68, "hist": [null, null, 118.47, 116.2, 121.64]}
+ ],
+ "noticias": [
   {
-   "fecha": "2026-12-11",
-   "titular_dia": "Bin Salmán planta a Trump, Europa sangra en bolsa y el ébola no da tregua",
-   "hist_fechas": [
-    "2026-12-04",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10"
+   "ambito": "int", "cat": "geo", "tema": "Geopolítica",
+   "titular": "Trump arranca a Putin dos treguas navideñas en Ucrania y un canje de 3.404 presos",
+   "lugar": "Washington ↔ Moscú",
+   "lat": 38.9, "lon": -77.04, "zoom": 1.6,
+   "hacia": {"lat": 55.75, "lon": 37.62},
+   "paises": ["840", "643", "804"],
+   "texto": "Tras una llamada con Putin, Trump ha anunciado dos altos el fuego en Ucrania por las fiestas: del final del 31 de diciembre a la medianoche del 2 de enero, y del 6 al 8 de enero, coincidiendo con la Navidad ortodoxa. Además se intercambiarán 3.404 militares, 1.702 por cada bando, aunque aún sin fecha. Trump propuso también una pausa del 24 al 26 de diciembre que todavía no está cerrada. Es poco tiempo, pero es la primera señal de deshielo en semanas.",
+   "clave": "Para el MUN: un alto el fuego temporal no es un armisticio ni un tratado de paz. Ten clara la diferencia entre tregua, armisticio y acuerdo de paz en Derecho Internacional Público.",
+   "fuentes": [
+    {"n": "Vozpópuli", "url": "https://www.vozpopuli.com/internacional/trump-y-putin-acuerdan-dos-altos-el-fuego-navidenos-en-ucrania-y-el-regreso-de-3404-prisioneros.html"},
+    {"n": "ABC Noticias", "url": "https://abcnoticias.mx/global/2026/12/11/rusia-y-ucrania-pactan-tregua-durante-navidad-y-ano-nuevo-segun-trump-298239.html"}
+   ]
+  },
+  {
+   "ambito": "int", "cat": "eco", "tema": "Economía",
+   "titular": "Adiós Netanyahu, hola rebajas: el Brent se hunde un 6 % y toca mínimos desde agosto",
+   "lugar": "Estrecho de Ormuz",
+   "lat": 26.57, "lon": 56.25, "zoom": 3,
+   "paises": ["364", "376", "840"],
+   "texto": "El petróleo se desplomó el viernes: el Brent cayó un 6,2 %, hasta unos 84,6 dólares, y el WTI bajó a unos 76,9, mínimos desde finales de agosto. Lo empujaron dos noticias: la Cámara de Representantes aprobó (213-208) una resolución que pide a Trump acabar la guerra con Irán, y Gadi Eisenkot ha sustituido a Netanyahu en Israel, lo que reduce el riesgo de un ataque israelí por su cuenta. El mercado está quitando la «prima de riesgo geopolítico», aunque no hay ningún alto el fuego sobre la mesa.",
+   "clave": "Para Economía Internacional: la prima de riesgo geopolítico es lo que paga el mercado por el miedo a que se corte el suministro. Cuando baja la tensión, el precio cae aunque no haya cambiado ni un barril.",
+   "fuentes": [
+    {"n": "El Periódico de la Energía", "url": "https://elperiodicodelaenergia.com/el-petroleo-se-desploma-ante-un-mas-que-evidente-fin-de-la-guerra"},
+    {"n": "Reuters (Business Recorder)", "url": "https://www.brecorder.com/news/40453137/oil-falls-5-after-us-house-vote-to-curb-iran-war-netanyahu-ouster"}
+   ]
+  },
+  {
+   "ambito": "int", "cat": "bolsa", "tema": "Bolsa",
+   "titular": "Los chips salvan el viernes, pero Wall Street cierra su peor semana en meses",
+   "lugar": "Nueva York, EE. UU.",
+   "lat": 40.71, "lon": -74.01, "zoom": 5,
+   "paises": ["840"],
+   "texto": "Wall Street respiró el viernes tras el batacazo del jueves: el Nasdaq subió un 1,1 % y el S&P 500 un 0,3 %, hasta 7.066 puntos, mientras el Dow Jones cedió un 0,3 %. Nvidia tocó mínimos de 52 semanas (123,88 $) antes de rebotar y cerrar en 127,53 $. Aun así, los índices acaban la semana con pérdidas cercanas al 3 %, por el miedo a más subidas de tipos de la Fed y las dudas sobre la rentabilidad de la IA.",
+   "clave": "Para Economía Internacional: un rebote de un día no cambia la tendencia. Fíjate en el balance semanal y en lo que hace la Fed, que es quien marca el precio del dinero para medio mundo.",
+   "fuentes": [
+    {"n": "El Tiempo Latino", "url": "https://eltiempolatino.com/2026/12/11/mercados/nasdaq-sube-1-1-con-el-rebote-tecnologico-y-el-desplome-del-petroleo-dow-jones-cede-0-3-y-s-p-500-gana-0-3-pero-la-semana-termina-en-rojo/"},
+    {"n": "Mi Bolsillo", "url": "https://www.mibolsillo.com/noticias/wall-street-cierra-mixto-este-viernes-con-el-impulso-de-nvidia-y-el-sector-tecnologico-20261211-0016.html"}
+   ]
+  },
+  {
+   "ambito": "int", "cat": "geo", "tema": "Geopolítica",
+   "titular": "Xi confirma que va a Miami: el G20 de Trump ya tiene a su invitado estrella",
+   "lugar": "Pekín ↔ Miami",
+   "lat": 39.9, "lon": 116.4, "zoom": 1.6,
+   "hacia": {"lat": 25.76, "lon": -80.19},
+   "paises": ["156", "840"],
+   "texto": "China ha confirmado que Xi Jinping asistirá a la cumbre del G20 que Trump organiza la semana que viene en Miami. Según la portavoz de Exteriores, Mao Ning, Xi llevará las «propuestas de China» para impulsar el crecimiento mundial. De fondo está la tregua comercial entre las dos potencias, que vence en enero y que Trump dice que prorrogará: alivio en chips y etano a cambio de acceso a tierras raras.",
+   "clave": "Para Economía Internacional: el G20 no es una organización internacional con tratado propio, sino un foro informal. Su fuerza depende de que vayan los que mandan, y Xi es de los que mandan.",
+   "fuentes": [
+    {"n": "Moncloa.com", "url": "https://www.moncloa.com/2026/12/11/xi-jinping-g20-miami-trump-3485286"},
+    {"n": "MVS Noticias", "url": "https://mvsnoticias.com/mundo/2026/12/11/confirma-china-viaje-de-xi-jinping-a-cumbre-del-g20-en-miami-756553.html"}
+   ]
+  },
+  {
+   "ambito": "int", "cat": "geo", "tema": "Geopolítica",
+   "lang": "en",
+   "titular": "India and Bangladesh's 30-year Ganges water deal expires with no replacement",
+   "lugar": "Farakka, India",
+   "lat": 24.81, "lon": 87.92, "zoom": 5,
+   "paises": ["356", "50"],
+   "texto": "The Ganges Water Treaty, signed by India and Bangladesh on 12 December 1996, expires today and no new deal has been agreed. It decided how the two countries share the river's water at the Farakka Barrage during the dry season, from January to May. Bangladesh wants a new agreement with a guaranteed minimum amount of water, while India says any new deal must reflect its growing population and demand. Relations have been tense since Bangladesh's former prime minister, Sheikh Hasina, fled to India in 2024.",
+   "clave": "Para Derecho Internacional Público y el MUN: ninguno de los dos es parte de la Convención de la ONU sobre cursos de agua internacionales (1997), así que todo depende del tratado bilateral. Gran tema para un comité de recursos.",
+   "fuentes": [
+    {"n": "Dhaka Tribune", "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427246/ganges-treaty-expires-tomorrow-no-new-deal-in"},
+    {"n": "Outlook India", "url": "https://www.outlookindia.com/international/india-bangladesh-ganga-water-treaty-expiry-2026-farakka-barrage-water-sharing-dispute-december-12"}
    ],
-   "mercados": [
-    {
-     "n": "S&P 500",
-     "v": "7.046,57",
-     "c": -2.91,
-     "hist": [
-      null,
-      7222.54,
-      7257.08,
-      7258.07,
-      7046.57
-     ]
-    },
-    {
-     "n": "MSCI World",
-     "v": "4.579,47",
-     "c": -2.19,
-     "hist": [
-      4704.09,
-      4663.87,
-      4680.4,
-      4681.8,
-      4579.47
-     ]
-    },
-    {
-     "n": "Oro",
-     "v": "3.769 $/oz",
-     "c": -1.64,
-     "hist": [
-      null,
-      null,
-      null,
-      3824.94,
-      3769.42
-     ]
-    },
-    {
-     "n": "Bitcoin",
-     "v": "47.300 $",
-     "c": -5.61,
-     "hist": [
-      null,
-      null,
-      null,
-      50112.6,
-      47299.5
-     ]
-    },
-    {
-     "n": "Nvidia",
-     "v": "125,57 $",
-     "c": -5.46,
-     "hist": [
-      138.81,
-      130.87,
-      129.86,
-      132.82,
-      125.57
-     ]
-    },
-    {
-     "n": "Anthropic",
-     "v": "116,20 $",
-     "c": -1.92,
-     "hist": [
-      126.0,
-      null,
-      null,
-      118.47,
-      116.2
-     ]
-    }
-   ],
-   "noticias": [
-    {
-     "ambito": "int",
-     "cat": "geo",
-     "tema": "Geopolítica",
-     "titular": "Los hutíes le arruinan el viaje a Bin Salmán: no irá al G20 de Miami",
-     "lugar": "Riad, Arabia Saudí",
-     "lat": 24.71,
-     "lon": 46.68,
-     "zoom": 3,
-     "paises": [
-      "682",
-      "887",
-      "840"
-     ],
-     "texto": "El príncipe heredero saudí, Mohamed bin Salmán, se queda en casa y no irá a la cumbre del G20 que Trump organiza en Miami los días 14 y 15. Dice que tiene que «supervisar» la seguridad del reino frente a la ola de misiles y drones de los hutíes de Yemen, que llegó a alcanzar la Kingdom Tower de Riad con 13 heridos. También cancela sus visitas a Italia y Grecia, y en su lugar irá el ministro de Exteriores, Faisal bin Farhan. Mientras, la coalición que lidera Arabia Saudí ha lanzado ataques masivos en Yemen.",
-     "clave": "Para el MUN: los hutíes son un actor no estatal capaz de cambiar la agenda de un G20. Repasa el papel de los actores no estatales en Derecho Internacional Público.",
-     "fuentes": [
-      {
-       "n": "EFE (Infobae)",
-       "url": "https://www.infobae.com/america/agencias/2026/12/11/bin-salman-cancela-su-viaje-al-g20-de-miami-para-supervisar-la-seguridad-de-arabia-saudi/"
-      },
-      {
-       "n": "Al-Monitor",
-       "url": "https://www.al-monitor.com/originals/2026/12/saudi-crown-prince-cancels-trip-miami-g20-along-visits-italy-greece"
-      }
-     ]
-    },
-    {
-     "ambito": "int",
-     "cat": "bolsa",
-     "tema": "Bolsa",
-     "titular": "La resaca de Wall Street llega a Europa: el IBEX pierde los 19.000 puntos",
-     "lugar": "Madrid, España",
-     "lat": 40.42,
-     "lon": -3.7,
-     "zoom": 3,
-     "paises": [
-      "724",
-      "250",
-      "276",
-      "380"
-     ],
-     "texto": "Las bolsas europeas han abierto el viernes con fuertes caídas, contagiadas por el desplome del jueves en Nueva York. El IBEX 35 llegó a perder más de un 2 % y bajó de los 19.000 puntos, con Repsol, Solaria, Indra, CaixaBank y Acciona entre los más castigados. A mediodía recortaba pérdidas y peleaba por volver a la cota de los 19.000. Pesan la subida de tipos de la Fed y las dudas sobre si las enormes inversiones en IA saldrán rentables.",
-     "clave": "Para Economía Internacional: es el contagio financiero. Los mercados están tan conectados que lo que decide la Fed en Washington mueve el IBEX en Madrid horas después.",
-     "fuentes": [
-      {
-       "n": "Press Digital (agencias)",
-       "url": "https://www.pressdigital.es/articulo/economia/2026-12-11/6128170-ibex-35-cae-16-apertura-pierde-19000-puntos-petroleo-bajando-4"
-      },
-      {
-       "n": "El Español (Invertia)",
-       "url": "https://www.elespanol.com/invertia/mercados/20261211/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744490436_10.html"
-      }
-     ]
-    },
-    {
-     "ambito": "int",
-     "cat": "geo",
-     "tema": "Geopolítica",
-     "titular": "Viernes negro en Ucrania: nueve muertos entre un minibús atacado y un coche bomba en Kiev",
-     "lugar": "Kiev, Ucrania",
-     "lat": 50.45,
-     "lon": 30.52,
-     "zoom": 5,
-     "paises": [
-      "804",
-      "643"
-     ],
-     "texto": "Nueve personas han muerto este viernes en Ucrania. Una parte, en un ataque ruso contra un minibús en el sur del país; otras cuatro, al explotar un coche en una calle céntrica de Kiev, según el alcalde, Vitali Klitschko. La Fiscalía trata la explosión de la capital como un «ataque terrorista». Llega justo cuando los primeros ministros bálticos se reúnen para hablar de defensa y de apoyo a Ucrania.",
-     "clave": "Para Derecho Internacional Público: atacar un vehículo civil choca con el principio de distinción del Derecho Internacional Humanitario (civiles vs. objetivos militares).",
-     "fuentes": [
-      {
-       "n": "AFP (Unitel)",
-       "url": "https://unitel.bo/noticias/agencias/nueve-muertos-en-ucrania-en-ataque-ruso-a-un-minibus-y-en-explosion-de-un-coche-en-kiev-IG25450448"
-      }
-     ]
-    },
-    {
-     "ambito": "int",
-     "cat": "eco",
-     "tema": "Economía",
-     "titular": "Reino Unido pone el freno de mano: su economía no creció nada en octubre",
-     "lugar": "Londres, Reino Unido",
-     "lat": 51.51,
-     "lon": -0.13,
-     "zoom": 5,
-     "paises": [
-      "826"
-     ],
-     "texto": "El PIB británico se quedó a cero en octubre respecto a septiembre, según la Oficina Nacional de Estadística (ONS). Los servicios cayeron un 0,1 % y anularon las subidas de la industria (+0,3 %) y la construcción (+0,7 %). Es la segunda vez en tres meses que la economía no crece mes a mes, aunque en los tres meses hasta octubre avanzó un 0,6 %. Energía cara, tipos altos y la espera por los presupuestos frenaron a hogares y empresas.",
-     "clave": "Para Economía Internacional: fíjate en la diferencia entre dato mensual y trimestral. Un mes plano no es una recesión; la recesión técnica son dos trimestres seguidos de caída.",
-     "fuentes": [
-      {
-       "n": "Bolsamanía",
-       "url": "https://www.bolsamania.com/noticias/economia/reino-unido-estanca-pib-no-muestra-crecimiento-octubre--24445706.html"
-      },
-      {
-       "n": "Capital",
-       "url": "https://capital.es/economia/el-pib-de-reino-unido-se-estanca-en-octubre-pese-al-avance-del-0-6-en-tres-meses/241864/"
-      }
-     ]
-    },
-    {
-     "ambito": "int",
-     "cat": "geo",
-     "tema": "Sanidad global",
-     "lang": "en",
-     "titular": "Ebola in Congo passes 13,000 cases as fighting slows the response",
-     "lugar": "Bunia, R. D. del Congo",
-     "lat": 1.56,
-     "lon": 30.25,
-     "zoom": 5,
-     "paises": [
-      "180"
-     ],
-     "texto": "The Ebola outbreak in the Democratic Republic of Congo has now passed 13,000 confirmed cases, and 6,495 people have died. It is the second-largest Ebola outbreak on record. It began in Ituri province in May and has spread to 8 of the country's 26 provinces. Attacks on health centres and ongoing fighting make it very hard for doctors to stop the virus.",
-     "clave": "Para el MUN (comités de la OMS o Consejo de Seguridad): una epidemia en zona de conflicto es a la vez crisis sanitaria y de seguridad. La Resolución 2177 (2014) ya trató el ébola como amenaza a la paz.",
-     "fuentes": [
-      {
-       "n": "Reuters (Yahoo News)",
-       "url": "https://www.yahoo.com/news/world/articles/congos-ebola-cases-exceed-13-234635521.html"
-      }
-     ],
-     "vocab": [
-      {
-       "en": "outbreak",
-       "es": "brote"
-      },
-      {
-       "en": "on record",
-       "es": "del que hay registro"
-      },
-      {
-       "en": "to spread",
-       "es": "propagarse"
-      },
-      {
-       "en": "ongoing",
-       "es": "en curso"
-      },
-      {
-       "en": "to hamper",
-       "es": "dificultar"
-      }
-     ]
-    },
-    {
-     "ambito": "esp",
-     "cat": "esp",
-     "tema": "Política",
-     "titular": "El voto desde el extranjero, al ring: la Junta Electoral estudia los recursos de Vox",
-     "lugar": "Madrid, España",
-     "lat": 40.42,
-     "lon": -3.69,
-     "zoom": 6,
-     "paises": [
-      "724"
-     ],
-     "texto": "La Junta Electoral Central se reúne hoy para resolver los primeros recursos de Vox contra el recuento del voto CERA, el de los españoles que viven fuera, en las elecciones del 29-N. Vox ve «desproporcionado» que ese voto haya favorecido al PSOE en muchas provincias, pero las juntas provinciales ya han rechazado sus quejas, como en A Coruña por unanimidad. Mientras no se resuelvan, se retrasa la entrega de credenciales de algunos diputados. Habrá otra reunión el lunes 14 o el martes 15, el plazo máximo.",
-     "clave": "Para Sistemas Políticos Comparados: la administración electoral independiente es una pieza clave de cualquier democracia. Compara la JEC con otros órganos electorales.",
-     "fuentes": [
-      {
-       "n": "EFE (Infobae)",
-       "url": "https://www.infobae.com/espana/agencias/2026/12/11/la-junta-electoral-se-pronuncia-sobre-los-recursos-de-vox-por-el-voto-exterior/"
-      },
-      {
-       "n": "Andalucía Información",
-       "url": "https://www.andaluciainformacion.es/espana/jec-decide-impugnaciones-presentadas-vox-recuento-voto-cera-comicios/202612111204053562914.html"
-      }
-     ]
-    },
-    {
-     "ambito": "esp",
-     "cat": "esp",
-     "tema": "España en la UE",
-     "titular": "Fumar y vapear saldrá más caro: la UE sube los impuestos al tabaco",
-     "lugar": "Bruselas, Bélgica",
-     "lat": 50.85,
-     "lon": 4.35,
-     "zoom": 4,
-     "hacia": {
-      "lat": 40.42,
-      "lon": -3.7
-     },
-     "paises": [
-      "56",
-      "724"
-     ],
-     "texto": "Los ministros de Economía de la UE (Ecofin) han acordado subir los impuestos mínimos al tabaco y aplicarlos también a vapeadores, tabaco calentado y bolsitas de nicotina. Es la primera gran reforma de la directiva desde 2011 y salió adelante tras levantarse el veto de Malta. España es de los países con el tabaco más barato de la UE, así que le tocará subir, aunque, según elEconomista, tendrá cuatro años más para endurecer su fiscalidad. El objetivo es una «generación sin tabaco» en 2040.",
-     "clave": "Para Organización de la UE: la fiscalidad exige unanimidad en el Consejo, por eso un solo país (Malta) pudo bloquearla durante semanas.",
-     "fuentes": [
-      {
-       "n": "EFE (HolaNews)",
-       "url": "https://holanews.com/la-ue-subira-los-impuestos-al-tabaco-y-gravara-nuevas-formas-de-consumo-como-el-vapeo/"
-      },
-      {
-       "n": "Deia",
-       "url": "https://www.deia.eus/actualidad/sociedad/2026/12/11/ue-acuerda-subir-impuestos-tabaco-11846226.html"
-      }
-     ]
-    },
-    {
-     "ambito": "esp",
-     "cat": "esp",
-     "tema": "Exterior",
-     "titular": "Milei le cierra la puerta a Enrique Santiago: deportado nada más aterrizar",
-     "lugar": "Buenos Aires ↔ Madrid",
-     "lat": -34.6,
-     "lon": -58.38,
-     "zoom": 1.6,
-     "hacia": {
-      "lat": 40.42,
-      "lon": -3.7
-     },
-     "paises": [
-      "32",
-      "724"
-     ],
-     "texto": "El diputado y secretario general del PCE, Enrique Santiago, denuncia que Argentina le negó la entrada y lo devolvió a España nada más llegar a Buenos Aires. Iba a la cumbre del Grupo de Puebla en La Rioja (Argentina) y asegura que se acreditó como diputado. Según él, en la frontera solo le dijeron que «no reúne los requisitos» para entrar, y habla del «autoritarismo» de Milei. Santiago representó en España a familiares de desaparecidos de la dictadura argentina.",
-     "clave": "Para Derecho Internacional Público: cada Estado decide soberanamente quién entra en su territorio, y la inmunidad parlamentaria de un diputado español no vale fuera de España.",
-     "fuentes": [
-      {
-       "n": "elDiario.es",
-       "url": "https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html"
-      },
-      {
-       "n": "Vozpópuli",
-       "url": "https://www.vozpopuli.com/actualidad/argentina-deporta-al-diputado-de-iu-enrique-santiago-que-denuncia-el-autoritarismo-del-senor-milei.html"
-      }
-     ]
-    }
+   "vocab": [
+    {"en": "treaty", "es": "tratado"},
+    {"en": "to expire", "es": "vencer, caducar"},
+    {"en": "dry season", "es": "estación seca"},
+    {"en": "barrage", "es": "presa, embalse"},
+    {"en": "to flee (fled)", "es": "huir (huyó)"}
+   ]
+  },
+  {
+   "ambito": "esp", "cat": "esp", "tema": "Política",
+   "titular": "Puigdemont deshace la maleta: vuelve hoy a Cataluña nueve años después",
+   "lugar": "Bruselas → Barcelona",
+   "lat": 41.39, "lon": 2.17, "zoom": 4,
+   "hacia": {"lat": 50.85, "lon": 4.35},
+   "paises": ["724", "56"],
+   "texto": "Ya amnistiado, Carles Puigdemont regresa hoy a España tras más de nueve años fuera. Sale de Waterloo de madrugada, vuela en chárter de Bruselas a El Prat y a mediodía lo recibe el presidente del Parlament, Josep Rull, donde dará su primer discurso político; luego hablará en la Ciutadella y por la tarde irá a Amer, su pueblo. El jueves 17 presentará una nueva hoja de ruta independentista, y Salvador Illa lo recibirá en el Palau antes de Navidad.",
+   "clave": "Para Sistemas Políticos Comparados: la amnistía es una herramienta excepcional del poder legislativo. Compara cómo otros Estados descentralizados han gestionado sus conflictos territoriales.",
+   "fuentes": [
+    {"n": "EFE (Infobae)", "url": "https://www.infobae.com/espana/agencias/2026/12/11/de-su-adios-a-waterloo-al-recibimiento-en-el-parlament-asi-sera-el-retorno-de-puigdemont/"},
+    {"n": "Orain", "url": "https://orain.eus/es/politica/2026/12/11/puigdemont-volvera-manana-del-exilio-sera-recibido-en-el-parlament/"}
+   ]
+  },
+  {
+   "ambito": "esp", "cat": "esp", "tema": "España en la UE",
+   "titular": "Venezuela, en pausa: el Gobierno en funciones pide a la UE esperar al nuevo Ejecutivo",
+   "lugar": "Madrid ↔ Bruselas",
+   "lat": 40.42, "lon": -3.7, "zoom": 4,
+   "hacia": {"lat": 50.85, "lon": 4.35},
+   "paises": ["724", "56", "862"],
+   "texto": "El Gobierno en funciones ha pedido al Consejo de Asuntos Exteriores de la UE aplazar la votación del lunes 14 sobre las sanciones a Venezuela hasta que haya un nuevo Gobierno investido en España. Feijóo exigía que España se opusiera a dejar fuera de la lista a la presidenta encargada, Delcy Rodríguez, y Moncloa le reprocha querer «imponer» su postura a Europa sin ser aún presidente. El régimen de sanciones caduca el 10 de enero.",
+   "clave": "Para Organización de la UE: las sanciones de la PESC se aprueban por unanimidad en el Consejo, así que basta con que un Estado pida esperar para frenarlo todo.",
+   "fuentes": [
+    {"n": "El Independiente", "url": "https://www.elindependiente.com/espana/2026/12/11/gobierno-ue-aplazar-votacion-venezuela-reproche-feijoo-sin-ser-presidente/"},
+    {"n": "Libertad Digital", "url": "https://www.libertaddigital.com/espana/politica/2026-12-11/el-gobierno-en-funciones-pide-aplazar-la-votacion-europea-sobre-las-sanciones-a-venezuela-tras-la-exigencia-de-feijoo-7504700/"}
+   ]
+  },
+  {
+   "ambito": "esp", "cat": "esp", "tema": "Sociedad",
+   "titular": "La Audiencia Nacional echa el freno a Cultura: la Fundación Franco sigue viva (por ahora)",
+   "lugar": "Madrid, España",
+   "lat": 40.42, "lon": -3.69, "zoom": 6,
+   "paises": ["724"],
+   "texto": "La Audiencia Nacional ha suspendido de forma cautelar la orden con la que el Ministerio de Cultura encargó pedir en los tribunales la extinción de la Fundación Francisco Franco, y además le impone las costas. No entra en si la fundación hace apología del franquismo: revisará posibles fallos del procedimiento, como la caducidad del expediente o que no se admitiera el testimonio de siete historiadores. La demanda civil de extinción, basada en la Ley de Memoria Democrática, sigue su curso.",
+   "clave": "Para Sistemas Políticos Comparados: es el control judicial de la Administración en acción. Compáralo con cómo Alemania prohíbe asociaciones que atacan el orden democrático.",
+   "fuentes": [
+    {"n": "Euronews", "url": "https://es.euronews.com/2026/12/11/justicia-espanola-suspende-forma-cautelar-proceso-gubernamental-extinguir-fundacion-franco"},
+    {"n": "elDiario.es", "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html"}
    ]
   }
  ]
-}
+},
+{"fecha":"2026-12-11","titular_dia":"Bin Salmán planta a Trump, Europa sangra en bolsa y el ébola no da tregua","hist_fechas":["2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10"],"mercados":[{"n":"S&P 500","v":"7.046,57","c":-2.91,"hist":[null,7222.54,7257.08,7258.07,7046.57]},{"n":"MSCI World","v":"4.579,47","c":-2.19,"hist":[4704.09,4663.87,4680.4,4681.8,4579.47]},{"n":"Oro","v":"3.769 $/oz","c":-1.64,"hist":[null,null,null,3824.94,3769.42]},{"n":"Bitcoin","v":"47.300 $","c":-5.61,"hist":[null,null,null,50112.6,47299.5]},{"n":"Nvidia","v":"125,57 $","c":-5.46,"hist":[138.81,130.87,129.86,132.82,125.57]},{"n":"Anthropic","v":"116,20 $","c":-1.92,"hist":[126.0,null,null,118.47,116.2]}],"noticias":[{"ambito":"int","cat":"geo","tema":"Geopolítica","titular":"Los hutíes le arruinan el viaje a Bin Salmán: no irá al G20 de Miami","lugar":"Riad, Arabia Saudí","lat":24.71,"lon":46.68,"zoom":3,"paises":["682","887","840"],"texto":"El príncipe heredero saudí, Mohamed bin Salmán, se queda en casa y no irá a la cumbre del G20 que Trump organiza en Miami los días 14 y 15. Dice que tiene que «supervisar» la seguridad del reino frente a la ola de misiles y drones de los hutíes de Yemen, que llegó a alcanzar la Kingdom Tower de Riad con 13 heridos. También cancela sus visitas a Italia y Grecia, y en su lugar irá el ministro de Exteriores, Faisal bin Farhan. Mientras, la coalición que lidera Arabia Saudí ha lanzado ataques masivos en Yemen.","clave":"Para el MUN: los hutíes son un actor no estatal capaz de cambiar la agenda de un G20. Repasa el papel de los actores no estatales en Derecho Internacional Público.","fuentes":[{"n":"EFE (Infobae)","url":"https://www.infobae.com/america/agencias/2026/12/11/bin-salman-cancela-su-viaje-al-g20-de-miami-para-supervisar-la-seguridad-de-arabia-saudi/"},{"n":"Al-Monitor","url":"https://www.al-monitor.com/originals/2026/12/saudi-crown-prince-cancels-trip-miami-g20-along-visits-italy-greece"}]},{"ambito":"int","cat":"bolsa","tema":"Bolsa","titular":"La resaca de Wall Street llega a Europa: el IBEX pierde los 19.000 puntos","lugar":"Madrid, España","lat":40.42,"lon":-3.7,"zoom":3,"paises":["724","250","276","380"],"texto":"Las bolsas europeas han abierto el viernes con fuertes caídas, contagiadas por el desplome del jueves en Nueva York. El IBEX 35 llegó a perder más de un 2 % y bajó de los 19.000 puntos, con Repsol, Solaria, Indra, CaixaBank y Acciona entre los más castigados. A mediodía recortaba pérdidas y peleaba por volver a la cota de los 19.000. Pesan la subida de tipos de la Fed y las dudas sobre si las enormes inversiones en IA saldrán rentables.","clave":"Para Economía Internacional: es el contagio financiero. Los mercados están tan conectados que lo que decide la Fed en Washington mueve el IBEX en Madrid horas después.","fuentes":[{"n":"Press Digital (agencias)","url":"https://www.pressdigital.es/articulo/economia/2026-12-11/6128170-ibex-35-cae-16-apertura-pierde-19000-puntos-petroleo-bajando-4"},{"n":"El Español (Invertia)","url":"https://www.elespanol.com/invertia/mercados/20261211/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744490436_10.html"}]},{"ambito":"int","cat":"geo","tema":"Geopolítica","titular":"Viernes negro en Ucrania: nueve muertos entre un minibús atacado y un coche bomba en Kiev","lugar":"Kiev, Ucrania","lat":50.45,"lon":30.52,"zoom":5,"paises":["804","643"],"texto":"Nueve personas han muerto este viernes en Ucrania. Una parte, en un ataque ruso contra un minibús en el sur del país; otras cuatro, al explotar un coche en una calle céntrica de Kiev, según el alcalde, Vitali Klitschko. La Fiscalía trata la explosión de la capital como un «ataque terrorista». Llega justo cuando los primeros ministros bálticos se reúnen para hablar de defensa y de apoyo a Ucrania.","clave":"Para Derecho Internacional Público: atacar un vehículo civil choca con el principio de distinción del Derecho Internacional Humanitario (civiles vs. objetivos militares).","fuentes":[{"n":"AFP (Unitel)","url":"https://unitel.bo/noticias/agencias/nueve-muertos-en-ucrania-en-ataque-ruso-a-un-minibus-y-en-explosion-de-un-coche-en-kiev-IG25450448"}]},{"ambito":"int","cat":"eco","tema":"Economía","titular":"Reino Unido pone el freno de mano: su economía no creció nada en octubre","lugar":"Londres, Reino Unido","lat":51.51,"lon":-0.13,"zoom":5,"paises":["826"],"texto":"El PIB británico se quedó a cero en octubre respecto a septiembre, según la Oficina Nacional de Estadística (ONS). Los servicios cayeron un 0,1 % y anularon las subidas de la industria (+0,3 %) y la construcción (+0,7 %). Es la segunda vez en tres meses que la economía no crece mes a mes, aunque en los tres meses hasta octubre avanzó un 0,6 %. Energía cara, tipos altos y la espera por los presupuestos frenaron a hogares y empresas.","clave":"Para Economía Internacional: fíjate en la diferencia entre dato mensual y trimestral. Un mes plano no es una recesión; la recesión técnica son dos trimestres seguidos de caída.","fuentes":[{"n":"Bolsamanía","url":"https://www.bolsamania.com/noticias/economia/reino-unido-estanca-pib-no-muestra-crecimiento-octubre--24445706.html"},{"n":"Capital","url":"https://capital.es/economia/el-pib-de-reino-unido-se-estanca-en-octubre-pese-al-avance-del-0-6-en-tres-meses/241864/"}]},{"ambito":"int","cat":"geo","tema":"Sanidad global","lang":"en","titular":"Ebola in Congo passes 13,000 cases as fighting slows the response","lugar":"Bunia, R. D. del Congo","lat":1.56,"lon":30.25,"zoom":5,"paises":["180"],"texto":"The Ebola outbreak in the Democratic Republic of Congo has now passed 13,000 confirmed cases, and 6,495 people have died. It is the second-largest Ebola outbreak on record. It began in Ituri province in May and has spread to 8 of the country's 26 provinces. Attacks on health centres and ongoing fighting make it very hard for doctors to stop the virus.","clave":"Para el MUN (comités de la OMS o Consejo de Seguridad): una epidemia en zona de conflicto es a la vez crisis sanitaria y de seguridad. La Resolución 2177 (2014) ya trató el ébola como amenaza a la paz.","fuentes":[{"n":"Reuters (Yahoo News)","url":"https://www.yahoo.com/news/world/articles/congos-ebola-cases-exceed-13-234635521.html"}],"vocab":[{"en":"outbreak","es":"brote"},{"en":"on record","es":"del que hay registro"},{"en":"to spread","es":"propagarse"},{"en":"ongoing","es":"en curso"},{"en":"to hamper","es":"dificultar"}]},{"ambito":"esp","cat":"esp","tema":"Política","titular":"El voto desde el extranjero, al ring: la Junta Electoral estudia los recursos de Vox","lugar":"Madrid, España","lat":40.42,"lon":-3.69,"zoom":6,"paises":["724"],"texto":"La Junta Electoral Central se reúne hoy para resolver los primeros recursos de Vox contra el recuento del voto CERA, el de los españoles que viven fuera, en las elecciones del 29-N. Vox ve «desproporcionado» que ese voto haya favorecido al PSOE en muchas provincias, pero las juntas provinciales ya han rechazado sus quejas, como en A Coruña por unanimidad. Mientras no se resuelvan, se retrasa la entrega de credenciales de algunos diputados. Habrá otra reunión el lunes 14 o el martes 15, el plazo máximo.","clave":"Para Sistemas Políticos Comparados: la administración electoral independiente es una pieza clave de cualquier democracia. Compara la JEC con otros órganos electorales.","fuentes":[{"n":"EFE (Infobae)","url":"https://www.infobae.com/espana/agencias/2026/12/11/la-junta-electoral-se-pronuncia-sobre-los-recursos-de-vox-por-el-voto-exterior/"},{"n":"Andalucía Información","url":"https://www.andaluciainformacion.es/espana/jec-decide-impugnaciones-presentadas-vox-recuento-voto-cera-comicios/202612111204053562914.html"}]},{"ambito":"esp","cat":"esp","tema":"España en la UE","titular":"Fumar y vapear saldrá más caro: la UE sube los impuestos al tabaco","lugar":"Bruselas, Bélgica","lat":50.85,"lon":4.35,"zoom":4,"hacia":{"lat":40.42,"lon":-3.7},"paises":["56","724"],"texto":"Los ministros de Economía de la UE (Ecofin) han acordado subir los impuestos mínimos al tabaco y aplicarlos también a vapeadores, tabaco calentado y bolsitas de nicotina. Es la primera gran reforma de la directiva desde 2011 y salió adelante tras levantarse el veto de Malta. España es de los países con el tabaco más barato de la UE, así que le tocará subir, aunque, según elEconomista, tendrá cuatro años más para endurecer su fiscalidad. El objetivo es una «generación sin tabaco» en 2040.","clave":"Para Organización de la UE: la fiscalidad exige unanimidad en el Consejo, por eso un solo país (Malta) pudo bloquearla durante semanas.","fuentes":[{"n":"EFE (HolaNews)","url":"https://holanews.com/la-ue-subira-los-impuestos-al-tabaco-y-gravara-nuevas-formas-de-consumo-como-el-vapeo/"},{"n":"Deia","url":"https://www.deia.eus/actualidad/sociedad/2026/12/11/ue-acuerda-subir-impuestos-tabaco-11846226.html"}]},{"ambito":"esp","cat":"esp","tema":"Exterior","titular":"Milei le cierra la puerta a Enrique Santiago: deportado nada más aterrizar","lugar":"Buenos Aires ↔ Madrid","lat":-34.6,"lon":-58.38,"zoom":1.6,"hacia":{"lat":40.42,"lon":-3.7},"paises":["32","724"],"texto":"El diputado y secretario general del PCE, Enrique Santiago, denuncia que Argentina le negó la entrada y lo devolvió a España nada más llegar a Buenos Aires. Iba a la cumbre del Grupo de Puebla en La Rioja (Argentina) y asegura que se acreditó como diputado. Según él, en la frontera solo le dijeron que «no reúne los requisitos» para entrar, y habla del «autoritarismo» de Milei. Santiago representó en España a familiares de desaparecidos de la dictadura argentina.","clave":"Para Derecho Internacional Público: cada Estado decide soberanamente quién entra en su territorio, y la inmunidad parlamentaria de un diputado español no vale fuera de España.","fuentes":[{"n":"elDiario.es","url":"https://www.eldiario.es/politica/enrique-santiago-denuncia-deportacion-argentina-gobierno-milei_1_13729047.html"},{"n":"Vozpópuli","url":"https://www.vozpopuli.com/actualidad/argentina-deporta-al-diputado-de-iu-enrique-santiago-que-denuncia-el-autoritarismo-del-senor-milei.html"}]}]}
+]}
