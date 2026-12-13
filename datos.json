@@ -1,5 +1,130 @@
 {"dias":[
 {
+ "fecha": "2026-12-13",
+ "titular_dia": "Serbia salta por los aires, Netanyahu toma la calle y Puigdemont ya pisa el Parlament",
+ "hist_fechas": ["2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"],
+ "mercados": [
+  {"n": "S&P 500", "v": "7.066,17", "c": 0.28, "hist": [7222.54, 7257.08, 7258.07, 7046.57, 7066.17]},
+  {"n": "MSCI World", "v": "4.554,24", "c": -0.14, "hist": [4663.87, 4680.4, 4681.8, 4560.69, 4554.24]},
+  {"n": "Oro", "v": "3.719 $/oz", "c": 0.97, "hist": [null, null, 3824.94, 3769.42, 3718.55]},
+  {"n": "Bitcoin", "v": "46.456 $", "c": -0.89, "hist": [null, null, 50112.6, 47299.5, 46456.0]},
+  {"n": "Nvidia", "v": "127,53 $", "c": 1.56, "hist": [130.87, 129.86, 132.82, 125.57, 127.53]},
+  {"n": "Anthropic", "v": "121,64 $", "c": 4.68, "hist": [null, null, 118.47, 116.2, 121.64]}
+ ],
+ "noticias": [
+  {
+   "ambito": "int", "cat": "geo", "tema": "Geopolítica",
+   "titular": "Infierno en Baric: una fábrica de explosivos estalla junto a Belgrado y deja 11 muertos",
+   "lugar": "Baric, Serbia",
+   "lat": 44.65, "lon": 20.26, "zoom": 5,
+   "paises": ["688"],
+   "texto": "Una cadena de explosiones arrasó el sábado la fábrica Prva Iskra-Namenska, que produce explosivos y material de defensa en Baric, a unos 20 km de Belgrado. Hay al menos 11 muertos, entre ellos un bombero, y el primer ministro en funciones, Djuro Macut, habla de más de 1.770 personas atendidas. Se ha declarado el estado de emergencia en Obrenovac, se ha evacuado el municipio y el agua del grifo no es potable. Serbia guarda tres días de luto nacional, de domingo a martes.",
+   "clave": "Para el MUN: Serbia exporta mucha munición en plena era de rearme. Un accidente así abre el debate sobre la seguridad de la industria de defensa y el control del comercio de armas (Tratado sobre el Comercio de Armas).",
+   "fuentes": [
+    {"n": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents"},
+    {"n": "La Nación", "url": "https://lanacion.com.ar/el-mundo/exploto-una-fabrica-de-municiones-en-serbia-cientos-de-heridos-rutas-cerradas-e-incendios-fuera-de-nid12122026"}
+   ]
+  },
+  {
+   "ambito": "int", "cat": "eco", "tema": "Economía",
+   "titular": "El G20 de Trump aterriza en su campo de golf: sin Ucrania, sin Sudáfrica y sin consenso",
+   "lugar": "Doral, Florida (EE. UU.)",
+   "lat": 25.81, "lon": -80.35, "zoom": 5,
+   "paises": ["840", "156", "643", "484", "32"],
+   "texto": "Los líderes del G20 llegan a Miami para la cumbre que arranca el lunes en el complejo Trump National Doral, la primera en EE. UU. en 17 años. Putin no irá (manda a Lavrov), Ucrania y Sudáfrica, miembro fundador, no han sido invitadas y Polonia sí. Con Irán, Ucrania, la IA y la energía sobre la mesa, casi nadie espera una declaración conjunta, así que lo jugoso estará en las bilaterales: Sheinbaum buscará aliviar los aranceles y salvar el T-MEC, y Milei espera su foto con Trump.",
+   "clave": "Para Economía Internacional: cuando un G20 no saca comunicado conjunto, la presidencia publica una 'declaración de la presidencia', que solo compromete al anfitrión. Vigila cuál de las dos sale el martes.",
+   "fuentes": [
+    {"n": "AP (Yahoo Noticias)", "url": "https://es-us.noticias.yahoo.com/l%C3%ADderes-g20-viajan-miami-profundas-185341247.html"},
+    {"n": "EFE (Infobae)", "url": "https://www.infobae.com/america/agencias/2026/12/13/milei-viaja-a-eeuu-para-participar-en-la-cumbre-del-g20-y-reencontrarse-con-trump/"}
+   ]
+  },
+  {
+   "ambito": "int", "cat": "geo", "tema": "Geopolítica",
+   "titular": "Netanyahu se pasa a la calle: piedras, la Ayalón cortada y 16 detenidos contra Eisenkot",
+   "lugar": "Tel Aviv, Israel",
+   "lat": 32.08, "lon": 34.78, "zoom": 5,
+   "paises": ["376"],
+   "texto": "Primer fin de semana del nuevo Gobierno de Gadi Eisenkot y primera bronca: unas mil personas convocadas por el bloque de Netanyahu, ahora en la oposición, cortaron la autopista Ayalón en Tel Aviv, con lanzamiento de piedras y pirotecnia, cuatro policías heridos y al menos 16 detenidos. A la vez, miles de personas se concentraron en la Plaza de los Rehenes en apoyo al Ejecutivo. Netanyahu dijo en X que «esta noche comienza la lucha». Eisenkot gobierna en minoría: fue investido con 58 votos a favor, 50 en contra y 12 abstenciones.",
+   "clave": "Para Sistemas Políticos Comparados: un Gobierno en minoría en un sistema parlamentario vive de las abstenciones. Compáralo con la investidura que se cuece ahora en España.",
+   "fuentes": [
+    {"n": "EFE (Infobae)", "url": "https://www.infobae.com/america/agencias/2026/12/13/al-menos-16-detenidos-en-disturbios-en-una-manifestacion-contra-eisenkot-en-tel-aviv/"},
+    {"n": "ABC News (Australia)", "url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256"}
+   ]
+  },
+  {
+   "ambito": "int", "cat": "bolsa", "tema": "Bolsa",
+   "titular": "Semana de examen en Wall Street: Oracle, Micron y 303 millones de acciones de Anthropic sueltas",
+   "lugar": "Nueva York, EE. UU.",
+   "lat": 40.71, "lon": -74.01, "zoom": 5,
+   "paises": ["840"],
+   "texto": "Tras su peor semana en meses, Wall Street encara otra cargada. Oracle presenta resultados el lunes y el mercado mirará con lupa su gasto en centros de datos y su flujo de caja negativo; Micron y Nike lo harán el jueves. El martes se libera parte del bloqueo (lockup) de Anthropic: hasta 303 millones de acciones podrán venderse, una prueba de fuego para la cotización, que el viernes entra además en los índices Russell. Y el jueves Howard Lutnick declara sobre controles a la exportación de chips, algo que afecta de lleno a Nvidia.",
+   "clave": "Para Economía Internacional: cuando acaba el lockup tras una salida a bolsa, los primeros inversores pueden vender y la oferta de acciones sube de golpe. Es pura ley de oferta y demanda aplicada a la bolsa (información, no consejo de inversión).",
+   "fuentes": [
+    {"n": "Investing.com", "url": "https://es.investing.com/news/stock-market-news/acciones-a-seguir-esta-semana-1418-de-diciembre-de-2026-3963272"}
+   ]
+  },
+  {
+   "ambito": "int", "cat": "geo", "tema": "Geopolítica",
+   "lang": "en",
+   "titular": "North Korea says Japan's new long-range missile sites are now its targets",
+   "lugar": "Pionyang ↔ Hokkaido",
+   "lat": 39.04, "lon": 125.76, "zoom": 3,
+   "hacia": {"lat": 43.06, "lon": 141.35},
+   "paises": ["408", "392"],
+   "texto": "On Friday, Japan deployed a new missile system, the Type-25 hyper velocity gliding projectile, on the northern island of Hokkaido. It has a range of several hundred kilometres. Kim Jong Sik, a senior official of North Korea's ruling party, said Pyongyang will now treat Japanese bases with long-range weapons as 'major targets' for its strategic weapons. He claimed Japan's army is moving towards the ability to strike first, while Tokyo says the system is only meant to strengthen deterrence.",
+   "clave": "Para Derecho Internacional Público y el MUN: la frontera entre disuasión y capacidad de 'ataque preventivo' es clave en el debate sobre la legítima defensa del artículo 51 de la Carta de la ONU.",
+   "fuentes": [
+    {"n": "Reuters (GMA News)", "url": "https://www.gmanetwork.com/news/topstories/world/1012459/north-korea-warns-japan-s-missile-deployments-will-become-targets-for-its-strategic-weapons/story/"}
+   ],
+   "vocab": [
+    {"en": "to deploy", "es": "desplegar"},
+    {"en": "range", "es": "alcance"},
+    {"en": "target", "es": "objetivo"},
+    {"en": "deterrence", "es": "disuasión"},
+    {"en": "to strike first", "es": "atacar primero"}
+   ]
+  },
+  {
+   "ambito": "esp", "cat": "esp", "tema": "Política",
+   "titular": "Puigdemont ya está aquí: perdón por la tardanza y a reactivar el procés «con IA»",
+   "lugar": "Barcelona, España",
+   "lat": 41.39, "lon": 2.17, "zoom": 6,
+   "paises": ["724"],
+   "texto": "Puigdemont aterrizó el sábado en El Prat en un chárter desde Bélgica y, ante unas 7.800 personas según EFE, fue recibido con honores de los Mossos en el Parlament. En un discurso de unos 12 minutos defendió la «legalidad» del 1-O y de la declaración de independencia de 2017 y pidió actualizar la hoja de ruta independentista, incluso a la «irrupción de la inteligencia artificial». En la Ciutadella pidió dejar atrás «la queja y el reproche» para rehacer mayorías, y se disculpó por no haber logrado la independencia: «Lo haremos».",
+   "clave": "Para Sistemas Políticos Comparados: el reconocimiento internacional que pide Puigdemont es justo lo que no tuvo en 2017. Repasa por qué la secesión unilateral fuera de contextos coloniales casi nunca se reconoce.",
+   "fuentes": [
+    {"n": "EFE (Infobae)", "url": "https://www.infobae.com/espana/agencias/2026/12/12/puigdemont-llama-a-reactivar-el-independentismo-en-su-regreso-a-cataluna/"},
+    {"n": "Moncloa.com", "url": "https://www.moncloa.com/2026/12/12/puigdemont-vuelve-parlament-amnistia-supremo-3485714"}
+   ]
+  },
+  {
+   "ambito": "esp", "cat": "esp", "tema": "Política",
+   "titular": "Feijóo, presidente… pero no antes de Reyes: PP y Vox se pelean por la Mesa del Congreso",
+   "lugar": "Madrid, España",
+   "lat": 40.42, "lon": -3.7, "zoom": 6,
+   "paises": ["724"],
+   "texto": "PP y Vox siguen sin acuerdo y ninguno espera la investidura de Feijóo antes de Reyes: lo más probable es mediados o finales de enero. El primer escollo es la presidencia del Congreso y la Mesa, que se votan el 23 de diciembre, cuando se constituyen las Cortes; el PP necesita a Vox para la mayoría absoluta en primera votación. Mañana lunes, a las 10:00, Sánchez y Feijóo escenifican el traspaso en La Moncloa, con Feijóo pidiendo al Gobierno en funciones que no haga indultos, nombramientos ni compromisos de gasto.",
+   "clave": "Para Sistemas Políticos Comparados: en España, el Gobierno en funciones se limita al «despacho ordinario» de los asuntos públicos (Ley del Gobierno, art. 21). Lo que no esté claro ahí es lo que discutirán el lunes.",
+   "fuentes": [
+    {"n": "ElNacional.cat", "url": "https://www.elnacional.cat/es/politica/traspaso-poderes-sanchez-feijoo-denuncias-pucherazo-eclipsan-negociacion-pp-vox_1739007_102.html"}
+   ]
+  },
+  {
+   "ambito": "esp", "cat": "esp", "tema": "Sociedad",
+   "titular": "Adiós a la Ley de Memoria: el PP confirma que la derogará y Cuelgamuros se queda en el aire",
+   "lugar": "Cuelgamuros (Madrid), España",
+   "lat": 40.64, "lon": -4.15, "zoom": 6,
+   "paises": ["724"],
+   "texto": "El PP ha confirmado que, si gobierna, derogará la Ley de Memoria Democrática de 2022 y la cambiará por una «norma de concordia», aunque mantendría la búsqueda de desaparecidos. Lo que más peligra es la resignificación de Cuelgamuros, que aún no tiene proyecto de ejecución ni obras. También perdería su base jurídica el intento de extinguir la Fundación Franco, y las exhumaciones, con unas 220 familias a la espera, quedarían en duda. Las más de 2.500 declaraciones de reparación ya concedidas, en cambio, no se anularían solo por derogar la ley.",
+   "clave": "Para Derecho Internacional Público: la ONU (Grupo de Trabajo sobre Desapariciones Forzadas) lleva años pidiendo a España verdad, justicia y reparación; derogar la ley también tiene lectura internacional.",
+   "fuentes": [
+    {"n": "EFE (Infobae)", "url": "https://www.infobae.com/espana/agencias/2026/12/13/que-quedaria-en-el-aire-sin-la-actual-ley-de-memoria-de-cuelgamuros-a-la-fundacion-franco/"},
+    {"n": "Noticias de Álava", "url": "https://www.noticiasdealava.eus/politica/2026/12/13/quedaria-aire-actual-ley-memoria-cuelgamuros-11851294.html"}
+   ]
+  }
+ ]
+},
+{
  "fecha": "2026-12-12",
  "titular_dia": "Tregua navideña en Ucrania, Puigdemont vuelve a casa y el petróleo se desinfla",
  "hist_fechas": ["2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11"],
